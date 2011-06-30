@@ -22,11 +22,11 @@ Please, don't use unnecessary spaces:
 wrong:
 
     if ( HAS_LIB_X )
-    add_subdirectory( dir )
-    endif ()
+        add_subdirectory( dir )
+    endif ( HAS_LIB_X )
 
 correct:
 
     if (HAS_LIB_X)
-    add_subdirectory(dir)
-    endif()
+        add_subdirectory(dir)
+    endif (HAS_LIB_X)
