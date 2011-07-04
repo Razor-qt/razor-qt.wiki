@@ -82,16 +82,28 @@ default:
 ## Line breaks
 Try to keep lines shorter than 100 characters, inserting line breaks as necessary.
 
-## Qt Includes
-If you add #includes for Qt classes, use both the module and class name. This allows library code to be used by applications without excessive compiler include paths.
+## Including headers
+* If you add #includes for Qt classes, use both the module and class name. This allows library code to be used by applications without excessive compiler include paths.
 Example:
 ```c++
 // wrong
 #include <QString>
- 
-// correct
+
+// right
 #include <QtCore/QString>
 ```
+
+* In source files, include specialized headers first, then generic headers.
+Example:
+```c++
+// right
+#include <qstring.h> // Qt class
+#include <new> // STL stuff
+#include <limits.h> // system stuff
+```
+* If you need to include qplatformdefs.h, always include it as the first header file.
+* If you need to include qt_x11_p.h, always include it as the last header file.
+
 
 ## Other helpful documents
 * http://developer.qt.nokia.com/wiki/Coding_Conventions
