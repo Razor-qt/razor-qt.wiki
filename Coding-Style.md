@@ -92,3 +92,7 @@ Example:
 // correct
 #include <QtCore/QString>
 ```
+
+## Other helpful documents
+* http://developer.qt.nokia.com/wiki/Coding_Conventions
+* http://doc.qt.nokia.com/qq/qq13-apis.html
