@@ -15,9 +15,7 @@ Use 4 spaces for indenting and indent ALL blocks:
 CMake is case-sensitive only for arguments or variables names.
 The commands are case-insensitive but we prefer the lowercase style.
 
-## Other things
-
-Please, don't use unnecessary spaces:
+## Please, don't use unnecessary spaces:
 
 wrong:
 
