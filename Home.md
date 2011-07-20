@@ -1,7 +1,8 @@
 Razor is a toolbox-like desktop-environment. While trying to feature everything a modern desktop has to offer (panel, session, desktop) it lets the user choose what to use.
 
-## For users
+## For users and packagers
 * [[Window Managers]]
+* [[External Dependencies]] - soft dependencies. Razor works without it but some functionality is limited.
 
 ## For developers
 * [[Coding Style]]
