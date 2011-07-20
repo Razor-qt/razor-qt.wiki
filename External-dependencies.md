@@ -1,0 +1,19 @@
+List of _runtime dependencies_ for Razor-qt.
+
+## librazorqt
+* **upower** installed and daemon running (dbus) to handle power management from menu/panel
+
+## razor-appswitcher
+none
+
+## razor-desktop
+none
+
+## razor-panel
+* plugin _Screensaver_: for standard (openbox/lightweight window managers) **xscreensaver** installed and daemon running. For plasma-less KDE it's hanlded by KDE screensaver module.
+
+## razor-runner
+* **bc**, the command line calculator installed to allow use math expressions.
+
+## razor-session
+none
