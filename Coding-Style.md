@@ -16,7 +16,7 @@ This document describes the recommended coding style for Razor-qt project. Nobod
 
 _Example:_
 ```c++
-// wrong
+// Wrong
 KProgressBar *prbar;
 QString prtxt, errstr, file_Name;
 class A 
@@ -25,7 +25,7 @@ private:
     int count;
 }
 
-// correct
+// Correct
 KProgressBar *downloadProgressBar;
 QString progressText;
 QString errorString;
@@ -45,27 +45,47 @@ private:
 
 _Example:_
 ```c++
-// wrong
+// Wrong
 QString* myString;
 if(true)
 {
 }
  
-// correct
+// Correct
 QString *myString;
 if (true) 
 {
 }
 ```
 ## Braces
-???
+As a base rule, the left curly brace always goes on the separate line:
+
+_Example:_
+```c++
+// Correct
+static void foo(int g)
+{
+    if (g)
+    {
+        qDebug("foo: %i", g);
+    }
+    else
+    {
+        qDebug("foo: zero");
+    }
+}
+ 
+class Moo
+{
+};
+```
 
 ## Switch statements
 Case labels are on the same column as the switch
 
 Example:
 ```c++
-// correct
+// Correct
 switch (myEnum) 
 {
 case Value1:
@@ -86,10 +106,10 @@ Try to keep lines shorter than 100 characters, inserting line breaks as necessar
 * If you add #includes for Qt classes, use both the module and class name. This allows library code to be used by applications without excessive compiler include paths.
 Example:
 ```c++
-// wrong
+// Wrong
 #include <QString>
 
-// right
+// Correct
 #include <QtCore/QString>
 ```
 
