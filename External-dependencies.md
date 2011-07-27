@@ -13,7 +13,7 @@ none
 * plugin _Screensaver_: for standard (openbox/lightweight window managers) **xscreensaver** installed and daemon running. For plasma-less KDE it's hanlded by KDE screensaver module.
 
 ## razor-runner
-* **bc**, the command line calculator installed to allow use math expressions.
+* <del>**bc**, the command line calculator installed to allow use math expressions.</de>
 
 ## razor-session
 none
