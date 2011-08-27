@@ -1,0 +1,10 @@
+suggested 3rd party apps to complete Qt based "fully featured" desktop.
+
+Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop repository](http://code.google.com/p/qtdesktop/) - prebuilt binary packages for openSUSE, Fedora, Mandriva.
+
+* [qlipper](http://code.google.com/p/qlipper/) - clipboard manager (maintaner: pvanek, QtDesktop)
+* [qterminal](https://gitorious.org/qterminal) - terminal emulator (maintaner: pvanek, QtDesktop)
+* [juffed](http://sourceforge.net/projects/juffed/) - text editor (QtDesktop)
+* [qxkb](http://code.google.com/p/qxkb/) - keyboard layout/language switcher (QtDesktop)
+* [qstardict](http://qstardict.ylsoftware.com/index.php) - dictionary (QtDesktop)
+* [clementine](http://www.clementine-player.org/) - music player
