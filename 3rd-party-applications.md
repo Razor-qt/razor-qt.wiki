@@ -7,4 +7,5 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [juffed](http://sourceforge.net/projects/juffed/) - text editor (QtDesktop)
 * [qxkb](http://code.google.com/p/qxkb/) - keyboard layout/language switcher (QtDesktop)
 * [qstardict](http://qstardict.ylsoftware.com/index.php) - dictionary (QtDesktop)
+* [goldendict](http://goldendict.org/) - dictionary
 * [clementine](http://www.clementine-player.org/) - music player
