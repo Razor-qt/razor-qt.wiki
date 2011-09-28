@@ -4,6 +4,7 @@
 * New component: Razor-runner program, a tool for launching applications.
 * New component: razor-config* tools
 * New component: qtxdg a standalone library for XDG standards in Qt available for 3rd party applications.
+* New component: Razor own menu (XDG standard)
 
 **Overall changes**
 
