@@ -28,7 +28,7 @@ Packages with appropriate source code repository content.
 ## Libraries and various data files
 
 * _razorqt-data_: themes, graphics from razorqt-resources subdir. It should be used as a dependency for all packages in "end user" category
-* _razorqt-devel_: includes and devel libs for _razorqt-libraries_
+* _razorqt-devel_: includes and devel libs for _razorqt-libraries_ and razor-x11info binary
 * _razorqt-libraries_: librazorqt, librazorqxt, librazormount, etc.
 
 * libqtxdg - this library is packed in its special package because it's shared and used by 3rd party apps. So suggested names are something like:
