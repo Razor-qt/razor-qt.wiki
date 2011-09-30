@@ -10,3 +10,4 @@ Razor is a toolbox-like desktop-environment. While trying to feature everything 
 ## For developers
 * [[Coding Style]]
 * [[CMake Coding Style]]
+* [[Packaging]]
