@@ -11,3 +11,4 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [clementine](http://www.clementine-player.org/) - music player
 * [qasmixer](http://xwmw.org/qasmixer/) - sound mixer/volume handler (QtDesktop)
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) - power management (QtDesktop)
+* [screengrab](http://code.google.com/p/screengrab-qt/) - screenshot maker (QtDesktop)
