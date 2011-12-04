@@ -13,3 +13,4 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) - power management (QtDesktop)
 * [screengrab](http://code.google.com/p/screengrab-qt/) - screenshot maker (QtDesktop)
 * [qps](http://kldp.net/projects/qps) - Visual Process Manager
+* [andromeda](https://gitorious.org/andromeda) - file manager (QtDesktop)
