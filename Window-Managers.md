@@ -5,7 +5,7 @@ Fully functional, most used, most tested.
 For now "The Official WM of Razor-qt".
 
 ## kwin (KDE4)
-works; minimal testing.
+Fully functional
 
 ## WindowMaker
 works; minimal testing.
