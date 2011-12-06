@@ -17,3 +17,4 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [nomacs](http://www.nomacs.org/) — image viewer
 * [vlc](http://www.videolan.org/) — powerful video player
 * [umplayer](http://www.umplayer.com/) — Qt-based frontend for mplayer
+* [smplayer](http://smplayer.sourceforge.net/) - Qt-based frontend for mplayer/mplayer2
