@@ -23,3 +23,4 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
 * Notification handler
+* wifi/network connection mannager
