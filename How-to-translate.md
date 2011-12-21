@@ -3,7 +3,7 @@ This is an howto that explains the steps required to translate Razor-qt.
 QT provides a set of tool to internationalize an application. If you never used it, the [Qt Linguist Manual](http://developer.qt.nokia.com/doc/qt-4.7/linguist-translators.html) may be useful for you. Additional, each sub-project have a small script that makes the translation is really easy.
 
 ### Install the programs.
-You need the _lupdate_ and _linguist_ programs. You can install they using your distro's package manager.
+You need the _lupdate_ and _linguist_ programs. You can install them using your distro's package manager.
 
 ### Get sources.
 You need the source tree. You can download the stable version of Razor-qt at http://razor-qt.org/install/razorqt-0.4.0.tar.bz2. Or latest development version at https://github.com/Razor-qt/razor-qt/tarball/master.
