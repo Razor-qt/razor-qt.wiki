@@ -2,26 +2,49 @@ suggested 3rd party apps to complete Qt based "fully featured" desktop.
 
 Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop repository](http://code.google.com/p/qtdesktop/) — prebuilt binary packages for openSUSE, Fedora, Mandriva.
 
-* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintaner: pvanek, QtDesktop)
-* [qterminal](https://gitorious.org/qterminal) — terminal emulator (maintaner: pvanek, QtDesktop)
+
+### Sound apps
+* [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
+* See issue #6
+
+
+### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
+
+### Web Browsers
+* [arora](http://code.google.com/p/arora/) - QtWebkit browser, very active development
+* [qupzilla](http://www.qupzilla.co.cc/) — QtWebkit browser
+
+### File Managers
+* [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
+* [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
+
+### Media Players
+* [clementine](http://www.clementine-player.org/) — Music player only
+* [smplayer](http://smplayer.sourceforge.net/) — Frontend for mplayer/mplayer2
+* [umplayer](http://www.umplayer.com/) — Frontend for mplayer
+* [vlc](www.videolan.org/vlc/) — Standalone media player
+
+### Image Viewers
+* [nomacs](http://www.nomacs.org/) — image viewer
+* Need a simpler one, more like EOG. QIViewer interface is alright but the code is dreadful.
+
+
+### Terminal emulators
+* [qterminal](https://gitorious.org/qterminal) — terminal emulator (maintaner: pvanek, QtDesktop)
+
+### Misc.
+* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintaner: pvanek, QtDesktop)
+* [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
+* [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 * [goldendict](http://goldendict.org/) — dictionary
-* [clementine](http://www.clementine-player.org/) — music player
-* [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
-* [screengrab](http://code.google.com/p/screengrab-qt/) — screenshot maker (QtDesktop)
-* [qps](http://kldp.net/projects/qps) — Visual Process Manager
-* [andromeda](https://gitorious.org/andromeda) — file manager (QtDesktop)
-* [nomacs](http://www.nomacs.org/) — image viewer
-* [vlc](http://www.videolan.org/) — powerful video player
-* [umplayer](http://www.umplayer.com/) — Qt-based frontend for mplayer
-* [smplayer](http://smplayer.sourceforge.net/) — Qt-based frontend for mplayer/mplayer2
-* [qupzilla](http://www.qupzilla.co.cc/) — Qt & Webkit browser
 
 
-### Needed applications/Qt alternatives
+## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
+* IM application
 * Notification handler
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
