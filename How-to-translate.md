@@ -20,14 +20,12 @@ The project uses a number of .desktop files. This is a text file, like:
 [Desktop Entry]
 ...
 Name=Razor Configuration Center
-Name[pl]=Panel sterowania Razor
-...
-
 Comment=Configure Razor-Qt modules
-Comment[pl]=Wszystkie ustawienia Razor-Qt
+GenericName=Razor Configuration
 ...
 
-GenericName=Razor Configuration
+Name[pl]=Panel sterowania Razor
+Comment[pl]=Wszystkie ustawienia Razor-Qt
 GenericName[pl]=Panel sterowania Razor
 ...
 ```
