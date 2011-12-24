@@ -48,3 +48,5 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * IM application
 * Notification handler
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
+* Alternative Git GUI. qgit4 development is dead
+* Good hex editor, see [qhexedit2](http://qhexedit2.googlecode.com/)
