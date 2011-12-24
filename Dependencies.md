@@ -12,5 +12,5 @@ list of packages required for running and/or building Razor
 * Qt4 devel support
 * gcc/g++
 * libudev devel support
-* libmagixk devel support
+* libmagick devel support
 * Doxygen (optional)
