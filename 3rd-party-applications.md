@@ -5,7 +5,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
-* See issue #6
+* See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
 
 ### Text Editors
