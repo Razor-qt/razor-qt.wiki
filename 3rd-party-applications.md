@@ -12,7 +12,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
 
 ### Web Browsers
-* [arora](http://code.google.com/p/arora/) - QtWebkit browser, very active development
+* [arora](http://code.google.com/p/arora/) - The original QtWebkit browser, development dead since May 2011
 * [qupzilla](http://www.qupzilla.co.cc/) — QtWebkit browser
 
 ### File Managers
