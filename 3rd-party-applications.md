@@ -34,18 +34,17 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qterminal](https://gitorious.org/qterminal) — terminal emulator (maintaner: pvanek, QtDesktop)
 
 ### Misc.
-* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintaner: pvanek, QtDesktop)
-* [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
-* [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
-* [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
-* [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 * [goldendict](http://goldendict.org/) — dictionary
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
-
+* [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
+* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintaner: pvanek, QtDesktop)
+* [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
+* [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
+* [qutIM](http://qutim.org/) — IM
+* [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
-* IM application
 * Notification handler
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
 * Alternative Git GUI. qgit4 development is dead
