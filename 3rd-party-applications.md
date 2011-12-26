@@ -17,6 +17,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### File Managers
 * [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
+* [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
 * [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
 
 ### Media Players
