@@ -27,7 +27,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [vlc](www.videolan.org/vlc/) — Standalone media player
 
 ### Image Viewers
-* [nomacs](http://www.nomacs.org/) — image viewer
+* [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
 * Need a simpler one, more like EOG. QIViewer interface is alright but the code is dreadful.
 
 
