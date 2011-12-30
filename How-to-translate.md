@@ -11,7 +11,7 @@ You need the source tree. You can download the stable version of Razor-qt at htt
 ### Translate. 
 **.ts files**
 
-Each sub-project, have the **translation** directory. It contains the translation files like **subproject_xx_YY.ts**. Where xx is the language and YY is the country code. You don't need to create the this file by hand, just run the **translate.sh** script. This script create a TS-file for your locale, and open it in the linguist program.
+Each sub-project, have the **translation** directory. It contains the translation files like **subproject_xx_YY.ts**. Where xx is the language and YY is the country code. You don't need to create the this file by hand, just run **translate.sh -edit**. This script create a TS-file for your locale, and open it in the linguist program.
 
 **.desktop files**
 
