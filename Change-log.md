@@ -1,4 +1,11 @@
 # Change log
+
+## New in development version 
+* New Ambiance theme. Thanks Jonian Guveli. 
+
+**Translations**
+
+* Czech translation. Thanks Pavel Fric.
  
 ## New in Razor-qt 0.4
 * New component: Razor-runner program, a tool for launching applications.
