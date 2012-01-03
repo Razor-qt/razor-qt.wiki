@@ -1,6 +1,6 @@
 Razor-qt uses cmake to configure and build. See [[Dependencies]] for the complete list of requirements.
 
-At first - obtain sources. It can be tarball (tar.bz2) or git clonning [see github help](http://help.github.com/).
+At first - obtain sources. It can be [tarball](https://github.com/Razor-qt/razor-qt/tarball/master) or git clonning [see github help](http://help.github.com/).
 
 For next text let's suppose you donwloaded `razorqt-0.4.0.tar.bz2` tarball. Character `$` is a sign for shell prompt.
 
