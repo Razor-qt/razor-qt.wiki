@@ -13,7 +13,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Web Browsers
 * [arora](http://code.google.com/p/arora/) - The original QtWebkit browser, development dead since May 2011
-* [qupzilla](http://www.qupzilla.co.cc/) — QtWebkit browser
+* [qupzilla](http://www.qupzilla.com/) — QtWebkit browser
 
 ### File Managers
 * [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
