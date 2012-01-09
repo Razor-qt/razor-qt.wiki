@@ -14,3 +14,6 @@ Razor is a toolbox-like desktop-environment. While trying to feature everything 
 * [[Packaging]]
 * [[How to translate]]
 * [[How to Compile It]]
+
+# Russian
+* [[How to create panel plugin (Rus)]] 
