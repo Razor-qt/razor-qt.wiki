@@ -2,6 +2,7 @@ List of _runtime dependencies_ for Razor-qt.
 
 ## librazorqt
 * **upower** installed and daemon running (dbus) to handle power management from menu/panel
+* **udisks** installed and daemon running (dbus) to handle removable media support in the panel
 
 ## razor-appswitcher
 none
