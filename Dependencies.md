@@ -12,6 +12,7 @@ list of packages required for running and/or building Razor
 * gcc/g++
 * libmagick devel support
 * Doxygen (optional)
+* libpolkit-qt-1 development support if you want to build razor-policykit utility
 
 ### Removed after 0.4.0
 
