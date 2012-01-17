@@ -43,6 +43,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 * [qutIM](http://qutim.org/) — IM
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
+* [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
@@ -50,3 +51,4 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
 * Alternative Git GUI. qgit4 development is dead
 * Good hex editor, see [qhexedit2](http://qhexedit2.googlecode.com/)
+* Mail client and/or the whole PIM suite
