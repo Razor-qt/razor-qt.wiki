@@ -23,3 +23,6 @@ panel has window decoration and it can be moved as a regular window.
 ## icewm
 works basically.
 Panel is duplicated by icewm's one (toplevel).
+
+## Compiz
+Works
