@@ -1,12 +1,42 @@
 # Change log
 
-## New in development version 
-* New Ambiance theme. Thanks Jonian Guveli. 
+## New in Razor-qt 0.4.1 (git master)
+
+* New component: razor-policykit. A tool to integrate various policykit related tasks for razor session (run as different user etc.)
+* new component: razor-power. A power management tool (end-user app).
+* new component: razor-autosuspend. A tool to suspend/wake-up laptops on Lid events or power status events.
+
+**Overall changes**
+
+* License cleanup - most of conflicting parts have been rewritten from scratch
+* XDG autostart and Razor-qt autostart feature improved
+* New Ambiance theme. Thanks Jonian Guveli.
+* many minor updates and improvements
 
 **Translations**
 
-* Czech translation. Thanks Pavel Fric.
- 
+* Czech. Thanks Pavel Fric.
+* Slovak. Thanks helix84.
+* Spanish. Thanks drencrom.
+* Hungarian. Thanks Kristóf Kiszel.
+* Chinese(simplified). Thanks librehat.
+* German. Thanks Egon Ashrafinia.
+
+**Panel**
+
+* panel can be horizontal or vertical now
+* panel width and height can be configured
+* clock: simple calendar implemented
+* Hello World plugin for panel for potential new developers
+
+**Session**
+
+* Limit auto-repeat attempts when application crashes frequently
+
+**Desktop**
+
+* walpapers per virtual desktop
+
 ## New in Razor-qt 0.4
 * New component: Razor-runner program, a tool for launching applications.
 * New component: razor-config* tools
