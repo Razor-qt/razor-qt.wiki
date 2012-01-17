@@ -39,7 +39,7 @@
 
 **Desktop**
 
-* option to use different wallpapers and widgets for each virtual desktop
+* Option to use different wallpapers and widgets for each virtual desktop
 
 ## New in Razor-qt 0.4
 * New component: Razor-runner program, a tool for launching applications.
