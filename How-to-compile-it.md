@@ -30,3 +30,13 @@ For next text let's suppose you donwloaded `razorqt-0.4.0.tar.bz2` tarball. Char
 * there are more useful variables to be defined. E.g. `-DCMAKE_BUILD_TYPE=debug` compiles razor with debugging symbols etc. Please see [Cmake documentation](http://www.cmake.org/cmake/help/cmake-2-8-docs.html#section_Variables)
 
 * if the configuration phase runs successfully then just run `make` and `make install`
+
+It is also possible to run one session in another virtual terminal.
+
+* create a new `.xinitrc` file
+
+    `$ echo 'exec razor-session -w openbox' > .xinitrc_razor`
+
+* run it with `xinit`
+
+    `$ sudo xinit .xinitrc_razor -- :1`
