@@ -1,6 +1,6 @@
-This is an howto that explains the steps required to translate Razor-qt. 
+This is the howto that explains the steps required to translate Razor-qt. 
 
-QT provides a set of tool to internationalize an application. If you never used it, the [Qt Linguist Manual](http://developer.qt.nokia.com/doc/qt-4.7/linguist-translators.html) may be useful for you. Additional, each sub-project have a small script that makes the translation is really easy.
+QT provides a set of tool to internationalize an application. If you have never used it, the [Qt Linguist Manual](http://developer.qt.nokia.com/doc/qt-4.7/linguist-translators.html) may be useful for you. Additionally, each sub-project have a small script that makes the translation is really easy.
 
 ### Install the programs.
 You need the _lupdate_ and _linguist_ programs. You can install them using your distro's package manager.
@@ -29,10 +29,10 @@ Comment[pl]=Wszystkie ustawienia Razor-Qt
 GenericName[pl]=Panel sterowania Razor
 ...
 ```
-Just add a lines for your language.
+Just add the lines for your language.
 
 ### Testing 
-If you want to test the translation you need to do some additional steps.
+If you want to test the translation you need some additional steps.
 Generate .qm file:
 ```bash
 lrelease razorpanel_clock_ru_RU.ts
