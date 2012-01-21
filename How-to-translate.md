@@ -1,6 +1,6 @@
 This is the howto that explains the steps required to translate Razor-qt. 
 
-QT provides a set of tool to internationalize an application. If you have never used it, the [Qt Linguist Manual](http://developer.qt.nokia.com/doc/qt-4.7/linguist-translators.html) may be useful for you. Additionally, each sub-project have a small script that makes the translation is really easy.
+QT provides a set of tool to internationalize an application. If you have never used it, the [Qt Linguist Manual](http://developer.qt.nokia.com/doc/qt-4.7/linguist-translators.html) may be useful for you. Additionally, each sub-project have a small script that makes the translation really easy.
 
 ### Install the programs.
 You need the _lupdate_ and _linguist_ programs. You can install them using your distro's package manager.
@@ -11,7 +11,7 @@ You need the source tree. You can download the stable version of Razor-qt at htt
 ### Translate. 
 **.ts files**
 
-Each sub-project, have the **translation** directory. It contains the translation files like **subproject_xx_YY.ts**. Where xx is the language and YY is the country code. You don't need to create the this file by hand, just run **translate.sh -edit**. This script create a TS-file for your locale, and open it in the linguist program.
+Each sub-project have the **translation** directory. It contains the translation files like **subproject_xx_YY.ts**. Where xx is the language and YY is the country code. You don't need to create the this file by hand, just run **translate.sh -edit**. This script create a TS-file for your locale, and open it in the linguist program.
 
 **.desktop files**
 
