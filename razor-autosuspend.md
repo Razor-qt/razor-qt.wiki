@@ -5,10 +5,13 @@ razor-autosuspend is (as of late january 2012) a somewhat incomplete application
 razor-autosuspend has been included in razor-qt and will be a part of the 0.4.1 release.
 
 ## Prerequisites 
+
 For razor-autosuspend to work, you need to have UPower installed on your system.
 
 ## Features
+
 With razor-autosuspend you can setup what shall happen if
+
 * the laptop lid is closed.
 * the power runs low.
 
