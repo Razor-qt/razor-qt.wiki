@@ -3,8 +3,9 @@
 razor-autosuspend is (as of late january 2012) a somewhat incomplete application that provides basic power management for your laptop.
 
 With razor-autosuspend you can setup what shall happen if
-- the laptop lid is closed.
-- the power runs low.
+
+* the laptop lid is closed.
+* the power runs low.
 
 You start razor-autosuspend from the command-line:
 
