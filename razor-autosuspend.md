@@ -11,7 +11,7 @@ You start razor-autosuspend from the command-line:
 
 `$ razor-autosuspend`
 
-and it should appear in your system tray (3 _z_'s). 
+and it should appear in your system tray (3 _z_'s on top of each other). 
 
 If you right-click the icon and click 'Settings...', you get a dialog where you can set up what should happen when the lid is closed or power runs low.
 
