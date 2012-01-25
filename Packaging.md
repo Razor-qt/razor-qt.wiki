@@ -19,13 +19,18 @@ Packages with appropriate source code repository content.
 **Note:** in Open Build Service are dependencies for libraries calculated automatically so it's not required to list library dependencies for those packages (in OBS).
 
 * _razorqt-appswitcher_
+* _razorqt-config_
 * _razorqt-desktop_
 * _razorqt-panel_ 
+* _razorqt-policykit-agent_
+* _razorqt-power_
 * _razorqt-runner_
 * _razorqt-session_ - should use openbox as a dependency
 * _razorqt-config_
 
 ## Libraries and various data files
+
+* _razorqt-session_: including /etc/xdg/autostart/razor*.desktop
 
 * _razorqt-data_: themes, graphics from razorqt-resources subdir. It should be used as a dependency for all packages in "end user" category
 * _razorqt-devel_: includes and devel libs for _razorqt-libraries_ and razor-x11info binary
