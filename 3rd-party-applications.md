@@ -3,10 +3,13 @@ suggested 3rd party apps to complete Qt based "fully featured" desktop.
 Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop repository](http://code.google.com/p/qtdesktop/) — prebuilt binary packages for openSUSE, Fedora, Mandriva.
 
 
+### IM apps
+* [psi](http://psi-im.org/) — IM app (XMPP only)
+* [qutIM](http://qutim.org/) — IM app (XMPP + other protocols)
+
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
-
 
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
@@ -41,7 +44,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintaner: pvanek, QtDesktop)
 * [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
-* [qutIM](http://qutim.org/) — IM
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 
