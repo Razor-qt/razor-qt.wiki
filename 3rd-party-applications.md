@@ -7,6 +7,16 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [psi](http://psi-im.org/) — IM app (XMPP only)
 * [qutIM](http://qutim.org/) — IM app (XMPP + other protocols)
 
+### Image Viewers
+* [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
+* Need a simpler one, more like EOG. QIViewer interface is alright but the code is dreadful.
+
+### Media Players
+* [clementine](http://www.clementine-player.org/) — Music player only
+* [smplayer](http://smplayer.sourceforge.net/) — Frontend for mplayer/mplayer2
+* [umplayer](http://www.umplayer.com/) — Frontend for mplayer
+* [vlc](www.videolan.org/vlc/) — Standalone media player
+
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
@@ -23,25 +33,14 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
 * [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
 
-### Media Players
-* [clementine](http://www.clementine-player.org/) — Music player only
-* [smplayer](http://smplayer.sourceforge.net/) — Frontend for mplayer/mplayer2
-* [umplayer](http://www.umplayer.com/) — Frontend for mplayer
-* [vlc](www.videolan.org/vlc/) — Standalone media player
-
-### Image Viewers
-* [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
-* Need a simpler one, more like EOG. QIViewer interface is alright but the code is dreadful.
-
-
 ### Terminal emulators
-* [qterminal](https://gitorious.org/qterminal) — terminal emulator (maintaner: pvanek, QtDesktop)
+* [qterminal](https://gitorious.org/qterminal) — terminal emulator (maintainer: pvanek, QtDesktop)
 
 ### Misc.
 * [goldendict](http://goldendict.org/) — dictionary
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
 * [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
-* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintaner: pvanek, QtDesktop)
+* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
 * [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
@@ -52,5 +51,5 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * Notification handler
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
 * Alternative Git GUI. qgit4 development is dead
-* Good hex editor, see [qhexedit2](http://qhexedit2.googlecode.com/)
+* Good hex editor (For developers), see [qhexedit2](http://qhexedit2.googlecode.com/)
 * Mail client and/or the whole PIM suite
