@@ -6,13 +6,9 @@
 * new component: razor-power. A power management tool (end-user app).
 * new component: razor-autosuspend. A tool to suspend/wake-up laptops on Lid events or power status events.
 
-**Release Notes**
-
-* desktop plugins needs to be reset manually due changes in the desktop module. Or just remove ~/.razor/desktop.conf and reconfigure again. We will implement version to version switch later.
-
 **Overall changes**
 
-* License cleanup - most of conflicting parts have been rewritten from scratch
+* License cleanup - conflicting parts have been rewritten from scratch
 * XDG autostart and Razor-qt autostart feature improved
 * New Ambiance theme. Thanks Jonian Guveli.
 * many minor updates and improvements
@@ -37,10 +33,6 @@
 **Session**
 
 * Limit auto-repeat attempts when application crashes frequently
-
-**Desktop**
-
-* Option to use different wallpapers and widgets for each virtual desktop
 
 ## New in Razor-qt 0.4
 * New component: Razor-runner program, a tool for launching applications.
