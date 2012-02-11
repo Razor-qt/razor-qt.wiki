@@ -22,6 +22,7 @@
 * Chinese(simplified). Thanks librehat.
 * German. Thanks Egon Ashrafinia.
 * Italian. Thanks quiro91.
+* Greek. Thanks iosifidis.
 
 **Panel**
 
