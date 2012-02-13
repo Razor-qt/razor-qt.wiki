@@ -15,7 +15,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [clementine](http://www.clementine-player.org/) — Music player only
 * [smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
 * [umplayer](http://www.umplayer.com/) — Frontend for mplayer
-* [vlc](www.videolan.org/vlc/) — Standalone media player
+* [vlc](http://www.videolan.org/vlc/) — Standalone media player
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
