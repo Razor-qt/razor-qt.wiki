@@ -1,6 +1,8 @@
 # Change log
 
-## New in Razor-qt 0.4.1 (git master)
+## git master (0.4.2 or 0.5.0)
+
+## New in Razor-qt 0.4.1
 
 * New component: razor-policykit. A tool to integrate various policykit related tasks for razor session (run as different user etc.)
 * new component: razor-power. A power management tool (end-user app).
