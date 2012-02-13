@@ -13,7 +13,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Media Players
 * [clementine](http://www.clementine-player.org/) — Music player only
-* [smplayer](http://smplayer.sourceforge.net/) — Frontend for mplayer/mplayer2
+* [smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
 * [umplayer](http://www.umplayer.com/) — Frontend for mplayer
 * [vlc](www.videolan.org/vlc/) — Standalone media player
 
