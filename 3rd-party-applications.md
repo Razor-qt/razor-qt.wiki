@@ -1,6 +1,6 @@
 suggested 3rd party apps to complete Qt based "fully featured" desktop.
 
-Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop repository](http://code.google.com/p/qtdesktop/) — prebuilt binary packages for openSUSE, Fedora, Mandriva.
+Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop repository](http://download.opensuse.org/repositories/X11:/QtDesktop/) — prebuilt binary packages for openSUSE, Fedora, Mandriva.
 
 
 ### IM apps
@@ -26,7 +26,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Web Browsers
 * [arora](http://code.google.com/p/arora/) - The original QtWebkit browser, development dead since May 2011
-* [qupzilla](http://www.qupzilla.com/) — QtWebkit browser
+* [qupzilla](http://www.qupzilla.com/) — QtWebkit browser, really usable after 1.1.8.
 
 ### File Managers
 * [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
