@@ -1,3 +1,5 @@
+# How to build Razor-qt
+
 # Any distribution
 
 Please check [Dependencies](http://github.com/Razor-qt/razor-qt/wiki/Dependencies) and [External Dependencies](http://github.com/Razor-qt/razor-qt/wiki/External-dependencies) and use your distribution packages accordingly.
