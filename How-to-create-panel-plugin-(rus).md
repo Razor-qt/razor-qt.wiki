@@ -1,7 +1,7 @@
 #How to по написанию плагинов для панели.
 ##Немного теории.
 Плагин для панели - это библиотека написаная на C++. Еще одна обязательная вещь - это desktop-файл описывающий этот плагин. Так же могут быть дополнительные файлы, вроде переводов. 
-Сами плагины будут установлены в _/usr/local/lib/razor-panel_ или _/usr/lib/razor-panel_ (зависит от опции -DCMAKE_INSTALL_PREFFIX у cmake). Desktop файлы устанавливаются в _/usr/local/share/razor/razor-panel_, переводы в _/usr/local/share/razor/razor-panel/ИМЯ_ПЛАГИНА_.
+Сами плагины будут установлены в _/usr/local/lib/razor-panel_ или _/usr/lib/razor-panel_ (зависит от опции -DCMAKE_INSTALL_PREFIX у cmake). Desktop файлы устанавливаются в _/usr/local/share/razor/razor-panel_, переводы в _/usr/local/share/razor/razor-panel/ИМЯ_ПЛАГИНА_.
 
 Для сборки Вам нужно дерево исходников, последнюю версию можно взять из GIT `git clone git://github.com/Razor-qt/razor-qt.git` или как архив [отсюда](https://github.com/Razor-qt/razor-qt/tarball/master). Исходники плагинов для панели находятся в поддиректории razorqt-panel. 
 
