@@ -41,7 +41,8 @@ These commands are based on 0.4.1 release. Please adapt the commands to the vers
 ```
 tar xjf razorqt-0.4.1.tar.bz2
 cd razorqt-0.4.1
-cd cmake
+mkdir build
+cd build
 cmake ../
 make
 ```
@@ -49,7 +50,7 @@ make
 Make sure that you have build razor-qt
 ```
 cd razorqt-0.4.1
-cd cmake
+cd build
 ```
 And run as root:
 ```
