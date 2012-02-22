@@ -209,3 +209,7 @@ $ make && sudo make install
 $ razor-panel testplugin
 ```
 Панель будет пустой и тонкой, не проглядите ее. Добавьте новый плагин через меню и наслаждайтесь :)
+
+***
+Полезная статья о том как создавать "Pull request'ы на GitHub" - http://habrahabr.ru/blogs/Git/125999/ 
+
