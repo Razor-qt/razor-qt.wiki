@@ -19,7 +19,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [vlc](http://www.videolan.org/vlc/) — Standalone media player
 * [musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
 * [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
-* [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
 * [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
 
 ### Sound apps
