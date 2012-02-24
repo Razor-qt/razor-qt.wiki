@@ -29,6 +29,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
+* [texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
+* [FocusWriter](http://gottcode.org/focuswriter/) — A simple fullscreen word processor
 
 ### Web Browsers
 * [arora](http://code.google.com/p/arora/) - The original QtWebkit browser, development dead since May 2011
