@@ -57,6 +57,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 * [QComicBook ](http://qcomicbook.org/) — viewer for comic book archives.
 * [calibre](http://calibre-ebook.com/) —Ebook management application.
+* [clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
+* [minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
