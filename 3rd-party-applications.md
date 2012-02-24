@@ -39,7 +39,11 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
 
 ### Terminal emulators
-* [qterminal](https://gitorious.org/qterminal) — terminal emulator (maintainer: pvanek, QtDesktop)
+* [qterminal](https://gitorious.org/qterminal) —  terminal emulator (maintainer: pvanek, QtDesktop)
+
+###  Bittorrent Clients
+* [qBittorrent](http://www.qbittorrent.org/) —  An advanced P2P bittorrent client.
+* [transmission-qt](http://www.transmissionbt.com/) — Fast, easy, and free BitTorrent client.
 
 ### Misc.
 * [goldendict](http://goldendict.org/) — dictionary
