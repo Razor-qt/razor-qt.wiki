@@ -6,6 +6,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### IM apps
 * [psi](http://psi-im.org/) — IM app (XMPP only)
 * [qutIM](http://qutim.org/) — IM app (XMPP + other protocols)
+* [Kadu](http://kadu.im/) —  XMPP and Gadu-Gadu instant messenger.
 
 ### Image Viewers
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
