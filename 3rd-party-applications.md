@@ -9,6 +9,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Image Viewers
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
+* [photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerfull and highly configurable image viewer.
 * Need a simpler one, more like EOG. QIViewer interface is alright but the code is dreadful.
 
 ### Media Players
