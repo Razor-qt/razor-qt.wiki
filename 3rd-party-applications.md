@@ -20,6 +20,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
 * [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
 * [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
+* [QMPDClient](http://bitcheese.net/wiki/QMPDClient/) —  Qt4-based front-end for MPD.
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
