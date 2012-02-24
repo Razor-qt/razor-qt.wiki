@@ -17,6 +17,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
 * [umplayer](http://www.umplayer.com/) — Frontend for mplayer
 * [vlc](http://www.videolan.org/vlc/) — Standalone media player
+* [musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
+* [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
