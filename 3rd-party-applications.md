@@ -46,7 +46,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
-*[QComicBook ](http://qcomicbook.org/) — viewer for comic book archives.
+* [QComicBook ](http://qcomicbook.org/) — viewer for comic book archives.
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
