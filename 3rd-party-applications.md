@@ -64,10 +64,11 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
 * [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage and … your optical discs like CDs, DVDs and Blu-Rays.
+* [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) —GUI for W.I.N.E. 
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
-* Notification handler
+* Notification handler ( [qtnotifydaemon](http://qt-apps.org/content/show.php/qtnotifydaemon?content=143690))
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
 * Alternative Git GUI. qgit4 development is dead
 * Good hex editor (For developers), see [qhexedit2](http://qhexedit2.googlecode.com/)
