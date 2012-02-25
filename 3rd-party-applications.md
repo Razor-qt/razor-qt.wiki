@@ -62,6 +62,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
 * [minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
+* [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
