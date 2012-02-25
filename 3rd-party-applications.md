@@ -63,6 +63,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
+* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage and … your optical discs like CDs, DVDs and Blu-Rays.
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
