@@ -34,8 +34,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
 * [Fotowall](http://www.enricoros.com/opensource/fotowall/) — A tool for rendering collages 
 
-
-
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
 * [texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
@@ -66,14 +64,16 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
+* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [QComicBook ](http://qcomicbook.org/) — viewer for comic book archives.
 * [calibre](http://calibre-ebook.com/) —Ebook management application.
 * [clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
 * [minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
-* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
-* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage and … your optical discs like CDs, DVDs and Blu-Rays.
+* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) —GUI for W.I.N.E. 
+* [qwit](http://code.google.com/p/qwit/) — a client for Twitter
+* [luckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool 
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
