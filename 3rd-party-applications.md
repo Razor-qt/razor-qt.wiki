@@ -14,11 +14,13 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * Need a simpler one, more like EOG. QIViewer interface is alright but the code is dreadful.
 
 ### Media Players
-* [clementine](http://www.clementine-player.org/) — Music player only
 * [smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
 * [umplayer](http://www.umplayer.com/) — Frontend for mplayer
 * [vlc](http://www.videolan.org/vlc/) — Standalone media player
-* [musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
+
+###Music Players
+* [Clementine](http://www.clementine-player.org/) — modern music player and library organiser inspired by Amarok 1.4.
+* [Musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
 * [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
 * [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
 * [QMPDClient](http://bitcheese.net/wiki/QMPDClient/) —  Qt4-based front-end for MPD.
