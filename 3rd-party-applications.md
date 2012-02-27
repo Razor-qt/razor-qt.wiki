@@ -6,7 +6,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### IM apps
 * [psi](http://psi-im.org/) — IM app (XMPP only)
 * [qutIM](http://qutim.org/) — IM app (XMPP + other protocols)
-* [Kadu](http://kadu.im/) —  XMPP and Gadu-Gadu instant messenger.
+* [Kadu](http://kadu.im/) —  XMPP and Gadu-Gadu IM.
 
 ### Image Viewers
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
@@ -28,6 +28,13 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
+
+### Graphic Apps
+* [Pencil](http://pencil-animation.org/) — Animation/drawing software
+* [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
+* [Fotowall](http://www.enricoros.com/opensource/fotowall/) — A tool for rendering collages 
+
+
 
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
