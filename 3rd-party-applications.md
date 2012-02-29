@@ -29,7 +29,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
-Graphic Apps
+### Graphic Apps
 * [Pencil](http://pencil-animation.org/) — Animation/drawing software
 * [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
 
@@ -71,7 +71,6 @@ Graphic Apps
 * [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
-#### Internet Apps
 * [qwit](http://code.google.com/p/qwit/) — a client for Twitter
 * [clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
 * [minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
