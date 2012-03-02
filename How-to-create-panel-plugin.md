@@ -207,3 +207,9 @@ You can check the plugin by running a new panel and specify a separate configura
 $ Razor-panel testplugin
 ```
 The panel will be empty and thin, do not overlook it. You can add the plugin via popup menu and enjoy :)
+
+***
+These pages may be useful:
+
+* [Fork A Repo on github](http://help.github.com/fork-a-repo/)
+* [Send pull requests on github](http://help.github.com/send-pull-requests/)
