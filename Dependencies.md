@@ -13,6 +13,7 @@ list of packages required for running and/or building Razor
 * libmagick devel support
 * Doxygen (optional)
 * libpolkit-qt-1 development support if you want to build razor-policykit utility
+* libstatgrab development support for panel's cpu-monitor plugin
 
 ### Removed after 0.4.0
 
