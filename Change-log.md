@@ -2,6 +2,9 @@
 
 ## git master (0.4.2 or 0.5.0)
 
+* razor-lightdm-greeter
+* cpu monitor plugin for panel
+
 ## New in Razor-qt 0.4.1
 
 * New component: razor-policykit. A tool to integrate various policykit related tasks for razor session (run as different user etc.)
