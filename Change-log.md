@@ -4,6 +4,7 @@
 
 * razor-lightdm-greeter
 * cpu monitor plugin for panel
+* more XDG standards implemented
 
 ## New in Razor-qt 0.4.1
 
