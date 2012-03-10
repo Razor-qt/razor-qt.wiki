@@ -20,6 +20,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Psi](http://psi-im.org/) — IM app (XMPP only; slow development)
 * [QutIM](http://qutim.org/) — IM app (XMPP + other protocols)
 * [Kadu](http://kadu.im/) —  XMPP and Gadu-Gadu IM.
+* [Licq](http://licq.org/) —  Advanced graphical ICQ clone
+
 
 ### Image Viewers
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
@@ -32,11 +34,15 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Graphic Apps
 * [Pencil](http://pencil-animation.org/) — Animation/drawing software
 * [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
+* [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
 
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
 * [texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
+* [tea](http://tea-editor.sourceforge.net/) — text editor with an ultimate small sizethat provides you hundreds of functions.
 * [FocusWriter](http://gottcode.org/focuswriter/) — A simple fullscreen word processor
+* [qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
+* [lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
 
 ### Web Browsers
 * [Arora](http://code.google.com/p/arora/) — The original QtWebkit browser, development dead since May 2011
@@ -54,27 +60,31 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Bittorrent Clients
 * [qBittorrent](http://www.qbittorrent.org/) —  An advanced P2P bittorrent client.
 * [transmission-qt](http://www.transmissionbt.com/) — Fast, easy, and free BitTorrent client.
+* [qtorrent](http://thegraveyard.org/qtorrent.html) — A Bittorrent Qt GUI
 
 ### Dictionaries
 * [goldendict](http://goldendict.org/) — dictionary
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 
 ### Misc.
+* [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
+* [Calibre](http://calibre-ebook.com/) —Ebook management application.
+* [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
+* [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
+* [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
 * [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
+* [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
 * [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
-* [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
-* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
-* [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
-* [Calibre](http://calibre-ebook.com/) —Ebook management application.
-* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
-* [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
-* [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
 * [qwit](http://code.google.com/p/qwit/) — a client for Twitter
-* [clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
-* [minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
+* [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
+* [Scribus](http://www.scribus.net/) - A desktop publishing program
+* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
+* [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
+* [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
+* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
