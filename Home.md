@@ -16,6 +16,7 @@ Razor is a toolbox-like desktop-environment. While trying to feature everything 
 * [[How to translate]]
 * [[Transifex Translations]]
 * [[How to Compile It]]
+* [[RazorCmakeOptions]] - customized cmake setup
 * [[Release Management]]
 * [[How to create panel plugin]]
 
