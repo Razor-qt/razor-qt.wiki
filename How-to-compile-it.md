@@ -1,4 +1,4 @@
-Razor-qt uses cmake to configure and build. See [[Dependencies]] for the complete list of requirements. See [[RazorCmakeOptions]] for customized builds.
+Razor-qt uses cmake to configure and build. See [[Dependencies]] for the complete list of requirements. See [[Razor-cmake-Options]] for customized builds.
 
 At first - obtain sources. It can be [tarball](https://github.com/Razor-qt/razor-qt/tarball/master) or git clonning [see github help](http://help.github.com/).
 
@@ -29,7 +29,7 @@ For next text let's suppose you donwloaded `razorqt-0.4.0.tar.bz2` tarball. Char
 
 * there are more useful variables to be defined. E.g. `-DCMAKE_BUILD_TYPE=debug` compiles razor with debugging symbols etc. Please see [Cmake documentation](http://www.cmake.org/cmake/help/cmake-2-8-docs.html#section_Variables)
 
-* there are also some Razor related [[RazorCmakeOptions]].
+* there are also some Razor related [[Razor-cmake-Options]].
 
 * if the configuration phase runs successfully then just run `make` and `make install`
 
