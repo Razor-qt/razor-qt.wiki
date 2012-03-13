@@ -21,7 +21,7 @@ So you might run:
 ```
 apt-get install cmake libmagic-dev libpolkit-qt-1-dev \
 libpolkit-agent-1-dev libxcursor-dev libxcomposite-dev \
-libxdamage-dev doxigen
+libxdamage-dev doxygen
 ```
 
 to install these packages or use your prefered package manager.
