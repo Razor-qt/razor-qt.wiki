@@ -3,7 +3,7 @@ For some reasons you can build Razor-qt in your special way. It's not suggested 
 ## Options
 
 * _ENABLE_POLICYKIT_ - Enable policykit integration - default ON
-* _LIGHTDM_GREETER_ - Build lightdm greeter - default ON
+* _ENABLE_LIGHTDM_GREETER_ - Build lightdm greeter - default ON
 
 ### Panel Plugins
 
