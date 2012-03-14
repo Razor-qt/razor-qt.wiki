@@ -27,14 +27,15 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
 * [photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerfull and highly configurable image viewer.
 
+### Image Editors
+* [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
+* [EasyPaint](https://github.com/Gr1N/EasyPaint) — Simple image editor under active development
+* [Pencil](http://pencil-animation.org/) — Animation/drawing software
+* [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
+
 ### Sound apps
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
-
-### Graphic Apps
-* [Pencil](http://pencil-animation.org/) — Animation/drawing software
-* [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
-* [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
 
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
@@ -88,7 +89,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
-* Notification handler ( [qtnotifydaemon](http://qt-apps.org/content/show.php/qtnotifydaemon?content=143690))
+* Notification handler ([qtnotifydaemon](http://qt-apps.org/content/show.php/qtnotifydaemon?content=143690))
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
 * CD/USB ISO burner (like k3b)
 * hex editor (For developers), see [qhexedit2](http://qhexedit2.googlecode.com/)
