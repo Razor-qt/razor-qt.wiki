@@ -1,52 +1,33 @@
-This is the howto that explains the steps required to translate Razor-qt. 
+If you want to help translate we will be glad to see you in our [translation team](https://www.transifex.net/projects/p/razor-qt/) on Transifex server.
 
-QT provides a set of tool to internationalize an application. If you have never used it, the [Qt Linguist Manual](http://developer.qt.nokia.com/doc/qt-4.7/linguist-translators.html) may be useful for you. Additionally, each sub-project have a small script that makes the translation really easy.
+_Top translations:_
+![Translation status](https://www.transifex.net/projects/p/razor-qt/chart/image_png)
+***
 
-### Install the programs.
-You need the _lupdate_ and _linguist_ programs. You can install them using your distro's package manager.
+## Introduction
+Transifex is a highly scalable localization platform with a focus on integrating well with the existing workflow of both translators and developers. It aims in making it dead-simple for content providers to receive quality translations from big translation communities, no matter where the project is hosted. 
 
-### Get sources.
-You need the source tree. You can download the stable version of Razor-qt at http://razor-qt.org/install/razorqt-0.4.0.tar.bz2. Or latest development version at https://github.com/Razor-qt/razor-qt/tarball/master.
+## Goals
+* Provide an interface for translators to submit translations to multiple projects, regardless of the type of the underlying version control system (VCS) 
+* Reduce the overhead a project maintainer usually undertakes to administrate accounts for translators 
+* Help translators do more by eliminating the need to subscribe to each VCS and learn its commands and tricks 
+* Encourage collaboration between developers and maintainers and thus, increase the language coverage of the participant projects 
 
-### Translate. 
-**.ts files**
+## Bridge between your source code and translators
+Transifex acts like a bridge between your source code and translators. It doesn’t really matter what type of versioning control system is used to store the source code. All this tool needs to know is: where does the code live, who is entitled to work on translations, and if translations that are uploaded can be automatically committed upstream.
 
-Each sub-project have the **translation** directory. It contains the translation files like **subproject_xx_YY.ts**. Where xx is the language and YY is the country code. You don't need to create the this file by hand, just run **translate.sh -edit**. This script create a TS-file for your locale, and open it in the linguist program.
+## Workflow
+In order to translate Razor-qt components on transifex or upload translatione here you need to:
 
-**.desktop files**
+* create a (free) account in the Transifex server;
+* associate yourself with the Razor-qt project and the specific language you want to work on;
+* use the web interface to translate online. The translation is then validated and committed upstream into the official repository.
 
-The project uses a number of .desktop files. This is a text file, like:
-```
-[Desktop Entry]
-...
-Name=Razor Configuration Center
-Comment=Configure Razor-Qt modules
-GenericName=Razor Configuration
-...
+If you are responsible for managing one of the language teams or just want to make sure you know what is happening with the project as a whole, you can choose to be notified every time someone reserves a file for translation, writes down a comment, reviews someone’s work, or a commit takes place. Since people will have to reserve a file for translation, you can make sure that no two people work on the same file at the same time, in the end saving time, headaches and redundancy. Best of all, since your work can be committed automatically when you upload your translation, you can see in real time your progress and that of your teammates.
 
-Name[pl]=Panel sterowania Razor
-Comment[pl]=Wszystkie ustawienia Razor-Qt
-GenericName[pl]=Panel sterowania Razor
-...
-```
-Just add the lines for your language.
+## Links
+Razor-qt in Transifex: https://www.transifex.net/projects/p/razor-qt/
 
-### Testing 
-If you want to test the translation you need some additional steps.
-Generate .qm file:
-```bash
-lrelease razorpanel_clock_ru_RU.ts
-```
+Transifex Help Pages: http://help.transifex.net/
 
-Now you have the razorpanel\_clock\_ru\_RU.qm file, copy it into the application share directory. The path to it starts with _/usr/share/razor_ or _/usr/local/share/razor_, followed by the _sub-project name_ and possibly the _plugin name_. For example, directory for the panel clock plugin is _/usr/share/razor/razor-panel/clock/_.
-
-Run the program and test translation.
-```
-razor-panel
-```
-
-_Note: I hope we will simplify this step in the next release._
-
-### Publish
-Please open the [issue](https://github.com/Razor-qt/razor-qt/issues?sort=created&direction=desc&state=open) or send your .ts file to the [Razor-qt group](http://groups.google.com/group/razor-qt). 
-And get international fame :)
+Transifex Client manual: http://help.transifex.net/features/client/index.html
