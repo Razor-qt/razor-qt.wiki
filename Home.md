@@ -9,12 +9,14 @@ Razor is a toolbox-like desktop-environment. While trying to feature everything 
 * [[External Dependencies]] - soft/runtime/optional dependencies. Razor works without it but some functionality is limited.
 * [[Change log]] - Razor-qt changelog.
 
+## For translators
+* [[How to translate]]
+
+
 ## For developers
 * [[Coding Style]]
 * [[CMake Coding Style]]
 * [[Packaging]]
-* [[How to translate]]
-* [[Transifex Translations]]
 * [[How to Compile It]]
 * [[Razor-cmake-Options]] - customized cmake setup
 * [[Release Management]]
