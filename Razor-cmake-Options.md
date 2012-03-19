@@ -1,5 +1,10 @@
 For some reasons you can build Razor-qt in your special way. It's not suggested but of course you can do it... you should know what you are doing ;)
 
+## Override Autodetected
+
+* _LIB_SUFFIX_ - you can specify value of _/usr/lib_ suffix manually (eg. _64_ for _/usr/lib64_). It uses compiler for autodetection.
+* _RAZOR_ETC_XDG_DIRECTORY_ - specify where internal _QSettings_ should look for system-wide razor settings. It's usually _/etc/xdg_ but it can vary on some systems (eg. openSUSE uses _/etc/settings_). It uses _qmake_ for autodetection.
+
 ## Options
 
 * _ENABLE_POLICYKIT_ - Enable policykit integration - default ON
