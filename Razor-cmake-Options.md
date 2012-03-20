@@ -4,7 +4,7 @@ For some reasons you can build Razor-qt in your special way. It's not suggested 
 
 * _LIB_SUFFIX_ - you can specify value of _/usr/lib_ suffix manually (eg. _64_ for _/usr/lib64_). It uses compiler for autodetection.
 * _RAZOR_ETC_XDG_DIRECTORY_ - specify where internal _QSettings_ should look for system-wide razor settings. It's usually _/etc/xdg_ but it can vary on some systems (eg. openSUSE uses _/etc/settings_). It uses _qmake_ for autodetection.
-* _BUNDLE_XDG_UTILS_ - If you have xdg-utils newer than 2012-03-02, you can set -DBUNDLE_XDG_UTILS=No
+* _BUNDLE_XDG_UTILS_ - bundles xdg-open and xdg-mime. This is not needed if system xdg-utils are newer than 2012-03-02 - default Yes
 
 ## Options
 
