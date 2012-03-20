@@ -75,7 +75,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
 * [Calibre](http://calibre-ebook.com/) —Ebook management application.
 * [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
-* [LibreCAD](http://librecad.org/cms/home.html) —  CAD application for linux
+* [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
 * [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
 * [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
