@@ -37,6 +37,9 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
+### Video Editors
+* [Avidemux-qt](http://fixounet.free.fr/avidemux/) —  A graphical tool to edit video (QtDesktop)
+
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
 * [texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
@@ -69,8 +72,10 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Misc.
 * [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
+* [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
 * [Calibre](http://calibre-ebook.com/) —Ebook management application.
 * [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
+* [LibreCAD](http://librecad.org/cms/home.html) —  CAD application for linux
 * [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
 * [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
