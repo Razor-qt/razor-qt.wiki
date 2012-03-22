@@ -20,7 +20,9 @@ razor-appswitcher collides (but it's fine, it should be disabled by default anyw
 ## fvwm2
 Works. Average testing. To avoid the panel being handled as a regular window, you can use this Style line in your fvwm configuration file (usually _~/.fvwm/config_):
 
-    Style razor-panel !Borders, !Title, FixedSize, FixedPosition
+    Style razor-panel !Title, !Borders, !Handles, Layer 2, FixedSize, NeverFocus
+
+You might want to change the layer. In fvwm, regular programs use layer 4. Putting the panel in layer 2 (just as in the example above) you will be able to move windows over the panel. If you choose layer 6 instead, then most windows will remain behind the panel when you move them towards it.
 
 ## icewm
 works basically.
