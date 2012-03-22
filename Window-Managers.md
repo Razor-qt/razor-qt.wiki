@@ -17,9 +17,10 @@ works; minimal testing
 razor-panel is painted over some w16 widgets
 razor-appswitcher collides (but it's fine, it should be disabled by default anyway)
 
-## fvwm2 (is it really modern WM?)
-works basically.
-panel has window decoration and it can be moved as a regular window.
+## fvwm2
+Works. Average testing. To avoid the panel being handled as a regular window, you can use this Style line in your fvwm configuration file (usually _~/.fvwm/config_):
+
+    Style razor-panel !Borders, !Title, FixedSize, FixedPosition
 
 ## icewm
 works basically.
