@@ -21,6 +21,7 @@ Razor is a toolbox-like desktop-environment. While trying to feature everything 
 * [[Razor-cmake-Options]] - customized cmake setup
 * [[Release Management]]
 * [[How to create panel plugin]]
+* [[ToDo]]
 
 # Russian
 * [[How to create panel plugin (Rus)]]
