@@ -1,4 +1,4 @@
-# Release 0.5
+## Release 0.5
 
 1. Fix the panel sizing.
 2. Improvements in razor-runner (almost done).
