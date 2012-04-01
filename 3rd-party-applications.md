@@ -79,6 +79,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
 * [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
+* [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
 * [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
