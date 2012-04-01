@@ -34,7 +34,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
 
 ### Sound apps
-* [qasmixer](http://xwmw.org/qasmixer/) — sound mixer/volume handler (QtDesktop)
+* [qasmixer](http://xwmw.org/qastools/applications/qasmixer.html) — sound mixer/volume handler (QtDesktop)
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
 ### Video Editors
