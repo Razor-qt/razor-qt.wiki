@@ -5,7 +5,7 @@
 3. New build system, convenient for plugin developers.
 4. The grouping of tasks in the task panel.
 5. New LinuxMint-style menu. Yunior Barceló Chávez, there is progress?
-6. GUI for change razor theme. (Alex)
+6. GUI for change razor theme. (IN PROGRESS, Alex)
 7. Gui for adding new/remove current panel. https://github.com/Razor-qt/razor-qt/issues/54
 8. Notification daemon and client lib (IN PROGRESS, w0land)
 9. Keyboard global shortcuts (IN PROGRESS, Aaron Lewis)
