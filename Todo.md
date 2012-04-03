@@ -1,7 +1,7 @@
 ## Release 0.5
 
 1. Fix the panel sizing.
-2. Improvements in razor-runner (IN PROGRESS, alex?).
+2. <s>Improvements in razor-runner (IN PROGRESS, alex?).</s> Done.
 3. New build system, convenient for plugin developers.
 4. The grouping of tasks in the task panel.
 5. New LinuxMint-style menu. Yunior Barceló Chávez, there is progress?
