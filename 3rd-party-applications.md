@@ -92,6 +92,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
+* [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
