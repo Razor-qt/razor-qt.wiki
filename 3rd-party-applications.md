@@ -47,6 +47,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [FocusWriter](http://gottcode.org/focuswriter/) — A simple fullscreen word processor
 * [qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
 * [lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
+* [vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
 
 ### Web Browsers
 * [Arora](http://code.google.com/p/arora/) — The original QtWebkit browser, development dead since May 2011
