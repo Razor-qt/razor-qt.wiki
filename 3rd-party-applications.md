@@ -115,7 +115,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [musescore](http://www.musescore.org/en/) - A music score editor written in Qt
 * [mixxx](http://www.mixxx.org/) - Digital DJ mixing software 
 * [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
- * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
+* [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
 * [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
 * [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
 
