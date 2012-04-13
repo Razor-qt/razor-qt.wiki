@@ -15,6 +15,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
 * [QMPDClient](http://bitcheese.net/wiki/QMPDClient/) —  Qt4-based front-end for MPD.
 * [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
+* [Tomahawk](http://www.tomahawk-player.org/) — The social media player.
 
 ### IM apps
 * [Psi](http://psi-im.org/) — IM app (XMPP only; slow development)
@@ -26,6 +27,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Image Viewers
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
 * [photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerfull and highly configurable image viewer.
+* [limoo](http://getsilicon.org/limoo/) - An Image viewer, created using QML, Qt and C+
 
 ### Image Editors
 * [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
@@ -94,6 +96,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
+* [Pdf Viewer](http://qt-apps.org/content/show.php/Pdf+Viewer?content=149637) -  A simple program for viewing PDF files.
+* [Trojita](http://trojita.flaska.net/) -  An  IMAP email client
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
