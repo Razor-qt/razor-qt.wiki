@@ -34,6 +34,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [EasyPaint](https://github.com/Gr1N/EasyPaint) — Simple image editor under active development
 * [Pencil](http://pencil-animation.org/) — Animation/drawing software
 * [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
+* [fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
+
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qastools/applications/qasmixer.html) — sound mixer/volume handler (QtDesktop)
@@ -55,6 +57,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Arora](http://code.google.com/p/arora/) — The original QtWebkit browser, development dead since May 2011
 * [Opera](http://www.opera.com/) — Presto-based. Closed source, but very powerful.
 * [qupzilla](http://www.qupzilla.com/) — QtWebkit browser, really usable after 1.1.8.
+* [lightweight2](http://qt-apps.org/content/show.php/Lightweight2?content=139266) — Very small browser using Qt libraries
 
 ### File Managers
 * [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
@@ -98,6 +101,26 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
 * [Pdf Viewer](http://qt-apps.org/content/show.php/Pdf+Viewer?content=149637) -  A simple program for viewing PDF files.
 * [Trojita](http://trojita.flaska.net/) -  An  IMAP email client
+* [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
+* [avogadro](http://avogadro.openmolecules.net/wiki/Main_Page) - An advanced molecular editor
+* [convertall](http://convertall.bellz.org/) - Unit conversion program
+* [cirkuit](http://wwwu.uni-klu.ac.at/magostin/cirkuit.html) - An application for drawing high-quality line diagrams to include in TeX, LaTeX, or similar documents.
+* [dnetstats](http://checkppp.weebly.com/index.html) - Graphic monitor for the network. Show the network stats and the netmap
+* [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
+* [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
+* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
+* [fdesktoprecorder](http://opendesktop.org/content/show.php?content=147844) - A program that can video record a single window or your entire desktop using ffmpeg.
+* [lmms](http://lmms.sourceforge.net/) - The Linux MultiMedia Studio.
+* [keepassx](http://www.keepassx.org/) - Cross platform password manager
+* [musescore](http://www.musescore.org/en/) - A music score editor written in Qt
+* [mixxx](http://www.mixxx.org/) - Digital DJ mixing software 
+* [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
+ * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
+* [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
+* [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
+
+
+
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
