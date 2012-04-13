@@ -107,18 +107,18 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### FTP Software
 * [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
 
-## CAD Software
+### CAD Software
 * [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
 * [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
 
-## Battery Utilities
+### Battery Utilities
 * [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
 
-## Calculators
+### Calculators
 * [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
 
-## Rippers & Converting Software
+### Rippers & Converting Software
 * [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 
 ### Misc.
