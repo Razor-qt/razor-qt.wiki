@@ -76,50 +76,82 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [goldendict](http://goldendict.org/) — dictionary
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 
-### Misc.
-* [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
-* [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
-* [Calibre](http://calibre-ebook.com/) —Ebook management application.
-* [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
-* [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
+### Twitter Clients
+* [qwit](http://code.google.com/p/qwit/) — a client for Twitter
+* [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
+
+### CD burning application
+* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
+
+### Archiver
+* [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
+
+### Email Client
+* [Trojita](http://trojita.flaska.net/) -  An  IMAP email client
+
+### PDF viewers
+* [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
+* [Pdf Viewer](http://qt-apps.org/content/show.php/Pdf+Viewer?content=149637) -  A simple program for viewing PDF files.
+
+### Newsreaders & RSS Readers
+* [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
+
+### eBook Managers & Readers
+* [Calibre](http://calibre-ebook.com/) — Ebook management application.
+* [fbreader](http://fbreader.org/) — An e-book reader for Linux
+
+### Online Storage & Data Backup
 * [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
-* [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
-* [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
+* [spideroak](https://spideroak.com/) - Secure and consolidated free online backup, storage, access, sharing & sync tool for Windows, Mac OS X, and Linux.
+
+### FTP Software
+* [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
+
+## CAD Software
+* [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
+* [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
+
+## Battery Utilities
 * [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
+* [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
+
+## Calculators
+* [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
+
+## Rippers & Converting Software
+* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
+
+### Misc.
+* [avogadro](http://avogadro.openmolecules.net/wiki/Main_Page) - An advanced molecular editor
+* [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
+* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
+* [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
+* [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
+* [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
 * [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
-* [qwit](http://code.google.com/p/qwit/) — a client for Twitter
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [Scribus](http://www.scribus.net/) - A desktop publishing program
-* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
-* [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
 * [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
-* [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
-* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
-* [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
-* [Pdf Viewer](http://qt-apps.org/content/show.php/Pdf+Viewer?content=149637) -  A simple program for viewing PDF files.
-* [Trojita](http://trojita.flaska.net/) -  An  IMAP email client
 * [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
-* [avogadro](http://avogadro.openmolecules.net/wiki/Main_Page) - An advanced molecular editor
 * [convertall](http://convertall.bellz.org/) - Unit conversion program
 * [cirkuit](http://wwwu.uni-klu.ac.at/magostin/cirkuit.html) - An application for drawing high-quality line diagrams to include in TeX, LaTeX, or similar documents.
 * [dnetstats](http://checkppp.weebly.com/index.html) - Graphic monitor for the network. Show the network stats and the netmap
-* [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
 * [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
-* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 * [fdesktoprecorder](http://opendesktop.org/content/show.php?content=147844) - A program that can video record a single window or your entire desktop using ffmpeg.
 * [lmms](http://lmms.sourceforge.net/) - The Linux MultiMedia Studio.
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [musescore](http://www.musescore.org/en/) - A music score editor written in Qt
 * [mixxx](http://www.mixxx.org/) - Digital DJ mixing software 
 * [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
-* [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
-* [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
-* [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
-
-
+* [vidalia](https://www.torproject.org/vidalia) - Controller GUI for Tor
+* [traverso](http://traverso-daw.org/) - Digital Audio Workstation with an innovative User Interface
+* [silicon](http://www.hyperray.net/hyperget/silicon-auto-image-mounter) - Auto image mounter (Iso, Squashfs and ... files ).
+* [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
+* [scantailor](http://scantailor.sourceforge.net) - Interactive post-processing tool for scanned pages
+* [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
 
 
 ## Needed applications/Qt alternatives
