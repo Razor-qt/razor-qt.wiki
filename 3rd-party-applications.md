@@ -30,12 +30,16 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [limoo](http://getsilicon.org/limoo/) - An Image viewer, created using QML, Qt and C+
 
 ### Image Editors
-* [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
+
 * [EasyPaint](https://github.com/Gr1N/EasyPaint) — Simple image editor under active development
 * [Pencil](http://pencil-animation.org/) — Animation/drawing software
-* [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
-* [fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
 
+### Graphic Tools
+* [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
+* [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
+* [Scribus](http://www.scribus.net/) - A desktop publishing program
+* [fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
+* [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qastools/applications/qasmixer.html) — sound mixer/volume handler (QtDesktop)
@@ -115,8 +119,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
 
-### Calculators
-* [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
 
 ### Rippers & Converting Software
 * [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
@@ -127,33 +129,42 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
 * [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
 
-### Misc.
+### Scientific Applications
 * [avogadro](http://avogadro.openmolecules.net/wiki/Main_Page) - An advanced molecular editor
-* [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
+* [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
+* [convertall](http://convertall.bellz.org/) - Unit conversion program
+
+### Notes Managment
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
-* [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
+
+### Iso Tools
+* [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
+* [silicon](http://www.hyperray.net/hyperget/silicon-auto-image-mounter) - Auto image mounter (Iso, Squashfs and ... files ).
+
+### System Tools
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
+
+### Utilities
 * [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
 * [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
-* [Scribus](http://www.scribus.net/) - A desktop publishing program
+* [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
+* [keepassx](http://www.keepassx.org/) - Cross platform password manager
+* [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
 * [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
+
+### Misc.
 * [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
-* [convertall](http://convertall.bellz.org/) - Unit conversion program
 * [cirkuit](http://wwwu.uni-klu.ac.at/magostin/cirkuit.html) - An application for drawing high-quality line diagrams to include in TeX, LaTeX, or similar documents.
 * [dnetstats](http://checkppp.weebly.com/index.html) - Graphic monitor for the network. Show the network stats and the netmap
-* [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
 * [fdesktoprecorder](http://opendesktop.org/content/show.php?content=147844) - A program that can video record a single window or your entire desktop using ffmpeg.
 * [lmms](http://lmms.sourceforge.net/) - The Linux MultiMedia Studio.
-* [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [musescore](http://www.musescore.org/en/) - A music score editor written in Qt
 * [mixxx](http://www.mixxx.org/) - Digital DJ mixing software 
 * [vidalia](https://www.torproject.org/vidalia) - Controller GUI for Tor
 * [traverso](http://traverso-daw.org/) - Digital Audio Workstation with an innovative User Interface
-* [silicon](http://www.hyperray.net/hyperget/silicon-auto-image-mounter) - Auto image mounter (Iso, Squashfs and ... files ).
 * [scantailor](http://scantailor.sourceforge.net) - Interactive post-processing tool for scanned pages
-* [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
 
 
 ## Needed applications/Qt alternatives
