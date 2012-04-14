@@ -97,6 +97,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
 * [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
+*
 
 ### FTP Software
 * [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
@@ -110,7 +111,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
 
 ### Utilities
-* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 * [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
@@ -119,7 +119,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
-* [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
+* [QGMailNotifier](http://qt-apps.org/content/show.php/QGMailNotifier?content=85979) - A  GMail notifier,
+
 
 ### eBook Managers & Readers
 * [Calibre](http://calibre-ebook.com/) — Ebook management application.
@@ -142,10 +143,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
 * [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
 
-
-
-
 ### Misc.
+* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
 * [cirkuit](http://wwwu.uni-klu.ac.at/magostin/cirkuit.html) - An application for drawing high-quality line diagrams to include in TeX, LaTeX, or similar documents.
@@ -157,6 +156,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [vidalia](https://www.torproject.org/vidalia) - Controller GUI for Tor
 * [traverso](http://traverso-daw.org/) - Digital Audio Workstation with an innovative User Interface
 * [scantailor](http://scantailor.sourceforge.net) - Interactive post-processing tool for scanned pages
+* [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
 
 
 ## Needed applications/Qt alternatives
