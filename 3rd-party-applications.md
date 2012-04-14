@@ -14,15 +14,12 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
 * [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
 * [QMPDClient](http://bitcheese.net/wiki/QMPDClient/) —  Qt4-based front-end for MPD.
-* [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
 * [Tomahawk](http://www.tomahawk-player.org/) — The social media player.
+* [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
 
-### IM apps
-* [Psi](http://psi-im.org/) — IM app (XMPP only; slow development)
-* [QutIM](http://qutim.org/) — IM app (XMPP + other protocols)
-* [Kadu](http://kadu.im/) —  XMPP and Gadu-Gadu IM.
-* [Licq](http://licq.org/) —  Advanced graphical ICQ clone
-
+### Sound apps
+* [qasmixer](http://xwmw.org/qastools/applications/qasmixer.html) — sound mixer/volume handler (QtDesktop)
+* See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
 ### Image Viewers
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
@@ -30,7 +27,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [limoo](http://getsilicon.org/limoo/) - An Image viewer, created using QML, Qt and C+
 
 ### Image Editors
-
 * [EasyPaint](https://github.com/Gr1N/EasyPaint) — Simple image editor under active development
 * [Pencil](http://pencil-animation.org/) — Animation/drawing software
 
@@ -40,10 +36,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Scribus](http://www.scribus.net/) - A desktop publishing program
 * [fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
 * [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
-
-### Sound apps
-* [qasmixer](http://xwmw.org/qastools/applications/qasmixer.html) — sound mixer/volume handler (QtDesktop)
-* See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
 ### Video Editors
 * [Avidemux-qt](http://fixounet.free.fr/avidemux/) —  A graphical tool to edit video (QtDesktop)
@@ -63,10 +55,26 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qupzilla](http://www.qupzilla.com/) — QtWebkit browser, really usable after 1.1.8.
 * [lightweight2](http://qt-apps.org/content/show.php/Lightweight2?content=139266) — Very small browser using Qt libraries
 
+### Email Client
+* [Trojita](http://trojita.flaska.net/) -  An  IMAP email client
+
+### IM apps
+* [Psi](http://psi-im.org/) — IM app (XMPP only; slow development)
+* [QutIM](http://qutim.org/) — IM app (XMPP + other protocols)
+* [Kadu](http://kadu.im/) —  XMPP and Gadu-Gadu IM.
+* [Licq](http://licq.org/) —  Advanced graphical ICQ clone
+
+### Twitter Clients
+* [qwit](http://code.google.com/p/qwit/) — a client for Twitter
+* [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
+
 ### File Managers
 * [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
 * [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
 * [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
+
+### Archivers
+* [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
 
 ### Terminal emulators
 * [qterminal](https://gitorious.org/qterminal) —  terminal emulator (maintainer: pvanek, QtDesktop)
@@ -76,85 +84,69 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [transmission-qt](http://www.transmissionbt.com/) — Fast, easy, and free BitTorrent client.
 * [qtorrent](http://thegraveyard.org/qtorrent.html) — A Bittorrent Qt GUI
 
-### Dictionaries
-* [goldendict](http://goldendict.org/) — dictionary
-* [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
-
-### Twitter Clients
-* [qwit](http://code.google.com/p/qwit/) — a client for Twitter
-* [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
-
 ### CD burning application
 * [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
-
-### Archiver
-* [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
-
-### Email Client
-* [Trojita](http://trojita.flaska.net/) -  An  IMAP email client
 
 ### PDF viewers
 * [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
 * [Pdf Viewer](http://qt-apps.org/content/show.php/Pdf+Viewer?content=149637) -  A simple program for viewing PDF files.
-
-### Newsreaders & RSS Readers
-* [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
-
-### eBook Managers & Readers
-* [Calibre](http://calibre-ebook.com/) — Ebook management application.
-* [fbreader](http://fbreader.org/) — An e-book reader for Linux
-
-### Online Storage & Data Backup
-* [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
-* [spideroak](https://spideroak.com/) - Secure and consolidated free online backup, storage, access, sharing & sync tool for Windows, Mac OS X, and Linux.
-
-### FTP Software
-* [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
-
-### CAD Software
-* [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
-* [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
-
-### Battery Utilities
-* [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
-* [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
-
-
-### Rippers & Converting Software
-* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 
 ### Web Applications
 * [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
 * [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
 * [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
+* [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
+
+### FTP Software
+* [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
+
+### Online Storage & Data Backup
+* [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
+* [spideroak](https://spideroak.com/) - Secure and consolidated free online backup, storage, access, sharing & sync tool for Windows, Mac OS X, and Linux.
+
+### Notes Managment
+* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
+* [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
+
+### Utilities
+* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
+* [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
+* [keepassx](http://www.keepassx.org/) - Cross platform password manager
+* [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
+* [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
+* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
+* [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
+* [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
+* [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
+* [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
+
+### eBook Managers & Readers
+* [Calibre](http://calibre-ebook.com/) — Ebook management application.
+* [fbreader](http://fbreader.org/) — An e-book reader for Linux
+
+### Iso Tools
+* [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
+* [silicon](http://www.hyperray.net/hyperget/silicon-auto-image-mounter) - Auto image mounter (Iso, Squashfs and ... files ).
 
 ### Scientific Applications
 * [avogadro](http://avogadro.openmolecules.net/wiki/Main_Page) - An advanced molecular editor
 * [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
 * [convertall](http://convertall.bellz.org/) - Unit conversion program
 
-### Notes Managment
-* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
-* [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
+### Dictionaries
+* [goldendict](http://goldendict.org/) — dictionary
+* [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
 
-### Iso Tools
-* [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
-* [silicon](http://www.hyperray.net/hyperget/silicon-auto-image-mounter) - Auto image mounter (Iso, Squashfs and ... files ).
+### CAD Software
+* [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
+* [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
 
-### System Tools
-* [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 
-### Utilities
-* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
-* [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
-* [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
-* [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
-* [keepassx](http://www.keepassx.org/) - Cross platform password manager
-* [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
-* [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
+
 
 ### Misc.
+* [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
 * [cirkuit](http://wwwu.uni-klu.ac.at/magostin/cirkuit.html) - An application for drawing high-quality line diagrams to include in TeX, LaTeX, or similar documents.
 * [dnetstats](http://checkppp.weebly.com/index.html) - Graphic monitor for the network. Show the network stats and the netmap
