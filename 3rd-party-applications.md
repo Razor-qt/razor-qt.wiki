@@ -121,13 +121,17 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Rippers & Converting Software
 * [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 
+### Web Applications
+* [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
+* [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
+* [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
+* [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
+
 ### Misc.
 * [avogadro](http://avogadro.openmolecules.net/wiki/Main_Page) - An advanced molecular editor
 * [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
-* [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
-* [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
@@ -145,11 +149,9 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [musescore](http://www.musescore.org/en/) - A music score editor written in Qt
 * [mixxx](http://www.mixxx.org/) - Digital DJ mixing software 
-* [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
 * [vidalia](https://www.torproject.org/vidalia) - Controller GUI for Tor
 * [traverso](http://traverso-daw.org/) - Digital Audio Workstation with an innovative User Interface
 * [silicon](http://www.hyperray.net/hyperget/silicon-auto-image-mounter) - Auto image mounter (Iso, Squashfs and ... files ).
-* [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
 * [scantailor](http://scantailor.sourceforge.net) - Interactive post-processing tool for scanned pages
 * [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
 
