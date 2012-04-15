@@ -39,6 +39,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Video Editors
 * [Avidemux-qt](http://fixounet.free.fr/avidemux/) —  A graphical tool to edit video (QtDesktop)
+* [ffdiaporama](http://ffdiaporama.tuxfamily.org) —  Creation of videos sequences from images, titles, music
 
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
@@ -72,6 +73,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
 * [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
 * [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
+* [hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
 
 ### Archivers
 * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
@@ -119,12 +121,15 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
-* [QGMailNotifier](http://qt-apps.org/content/show.php/QGMailNotifier?content=85979) - A  GMail notifier,
-
+* [QGMailNotifier](http://qt-apps.org/content/show.php/QGMailNotifier?content=85979) - A  GMail notifier.
+* [Xgrabcolor](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=xgrabcolor&full=1) - A basic color picker
 
 ### eBook Managers & Readers
 * [Calibre](http://calibre-ebook.com/) — Ebook management application.
 * [fbreader](http://fbreader.org/) — An e-book reader for Linux
+* [coolreader3](http://www.coolreader.org/e-index.htm) — E-Book viewer for comfort reading (epub (non-DRM), fb2, txt, rtf, html, chm, tcr formats supported)
+
+
 
 ### Iso Tools
 * [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
@@ -157,6 +162,9 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [traverso](http://traverso-daw.org/) - Digital Audio Workstation with an innovative User Interface
 * [scantailor](http://scantailor.sourceforge.net) - Interactive post-processing tool for scanned pages
 * [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
+* [coquillo](http://qt-apps.org/content/show.php/Coquillo?content=141896) - Edit metadata / tags of various audio formats like MP3, Ogg/Vorbis and FLAC.
+* [lrcshow-x](http://www.kde-apps.org/content/show.php?content=103055) - A lyrics plugins, supporting Amarok2, Qmmp, and other Linux Players with full dbus interface functions
+* [qpxtool](http://qpxtool.sourceforge.net/) - Open Source Solution which intends to give you access to all available Quality Checks
 
 
 ## Needed applications/Qt alternatives
