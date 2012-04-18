@@ -152,9 +152,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
-* [cirkuit](http://wwwu.uni-klu.ac.at/magostin/cirkuit.html) - An application for drawing high-quality line diagrams to include in TeX, LaTeX, or similar documents.
 * [dnetstats](http://checkppp.weebly.com/index.html) - Graphic monitor for the network. Show the network stats and the netmap
-* [fdesktoprecorder](http://opendesktop.org/content/show.php?content=147844) - A program that can video record a single window or your entire desktop using ffmpeg.
 * [lmms](http://lmms.sourceforge.net/) - The Linux MultiMedia Studio.
 * [musescore](http://www.musescore.org/en/) - A music score editor written in Qt
 * [mixxx](http://www.mixxx.org/) - Digital DJ mixing software 
