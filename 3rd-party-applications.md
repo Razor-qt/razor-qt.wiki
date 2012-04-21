@@ -74,6 +74,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
 * [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
 * [hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
+* [Dino](http://dfm.sourceforge.net/) — an easy to use and powerful file manager. Includes a built in text editor.
 
 ### Archivers
 * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
@@ -113,6 +114,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
 
 ### Utilities
+* [copyq](http://fontmatrix.net/) -Font manager for Linux
 * [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
