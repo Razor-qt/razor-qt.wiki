@@ -114,7 +114,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
 
 ### Utilities
-* [copyq](http://fontmatrix.net/) -Font manager for Linux
+* [copyq](https://github.com/hluk/CopyQ) -clipboard manager with searchable and editable history.
 * [fontmatrix](http://fontmatrix.net/) -Font manager for Linux
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
