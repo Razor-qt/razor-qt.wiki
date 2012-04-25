@@ -44,6 +44,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Avidemux-qt](http://fixounet.free.fr/avidemux/) —  A graphical tool to edit video (QtDesktop)
 * [ffdiaporama](http://ffdiaporama.tuxfamily.org) —  Creation of videos sequences from images, titles, music
 * [hybrid-encoder](http://www.selur.de/) —A very complete gui for video encoding .
+
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
 * [texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
