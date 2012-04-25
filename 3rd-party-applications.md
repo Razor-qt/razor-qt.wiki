@@ -36,11 +36,14 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Scribus](http://www.scribus.net/) - A desktop publishing program
 * [fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
 * [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
+* [posterazor](http://posterazor.sourceforge.net/) — PosteRazor cuts a raster image into pieces which can be printed and assembled to a poster.
+* [trimage](http://trimage.org) — A GUI based lossless image compressor.
+
 
 ### Video Editors
 * [Avidemux-qt](http://fixounet.free.fr/avidemux/) —  A graphical tool to edit video (QtDesktop)
 * [ffdiaporama](http://ffdiaporama.tuxfamily.org) —  Creation of videos sequences from images, titles, music
-
+* [hybrid-encoder](http://www.selur.de/) —A very complete gui for video encoding .
 ### Text Editors
 * [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
 * [texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
@@ -49,6 +52,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
 * [lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
 * [vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
+* [trimage](http://trimage.org) — A GUI based lossless image compressor..
+
 
 ### Web Browsers
 * [Arora](http://code.google.com/p/arora/) — The original QtWebkit browser, development dead since May 2011
@@ -68,6 +73,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Twitter Clients
 * [qwit](http://code.google.com/p/qwit/) — a client for Twitter
 * [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
+* [hotot-qt](http://www.hotot.org/) — A lightweight & open source microblogging software (twitter identi.ca).
 
 ### File Managers
 * [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
@@ -100,7 +106,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
 * [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
 * [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
-*
+* [nomnom](http://nomnom.sourceforge.net/) —Application for downloading videos from Youtube and other similar video websites.
 
 ### FTP Software
 * [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
@@ -125,6 +131,9 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
 * [QGMailNotifier](http://qt-apps.org/content/show.php/QGMailNotifier?content=85979) - A  GMail notifier.
 * [Xgrabcolor](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=xgrabcolor&full=1) - A basic color picker
+* [Top](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=Top&full=1) — windowed version of the console top command.
+* [Taskbar](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=taskbar&full=1) — a transparent taskbar to collect users favorite applications and run them in a simple click.
+* [Transparency](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=transparency&full=1) —  a set of transparent applications.
 
 ### eBook Managers & Readers
 * [Calibre](http://calibre-ebook.com/) — Ebook management application.
@@ -141,6 +150,10 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [avogadro](http://avogadro.openmolecules.net/wiki/Main_Page) - An advanced molecular editor
 * [SpeedCrunch](http://speedcrunch.org/en_US/index.html) —a fast, high precision and powerful desktop calculator.
 * [convertall](http://convertall.bellz.org/) - Unit conversion program
+* [mendeleydesktop](http://www.mendeley.com/release-notes/) —Academic software for managing and sharing research papers (desktop client).
+* [klatexformula](http://klatexformula.sourceforge.net/) —KLatexFormula is a program to easily get an image from a LaTeX formula .
+* [qtoctave](https://forja.rediris.es/projects/csl-qtoctave/) — qt frontend for octave.
+
 
 ### Dictionaries
 * [goldendict](http://goldendict.org/) — dictionary
@@ -165,6 +178,24 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [coquillo](http://qt-apps.org/content/show.php/Coquillo?content=141896) - Edit metadata / tags of various audio formats like MP3, Ogg/Vorbis and FLAC.
 * [lrcshow-x](http://www.kde-apps.org/content/show.php?content=103055) - A lyrics plugins, supporting Amarok2, Qmmp, and other Linux Players with full dbus interface functions
 * [qpxtool](http://qpxtool.sourceforge.net/) - Open Source Solution which intends to give you access to all available Quality Checks
+* [kdiff3](http://kdiff3.sourceforge.net/) — A file comparator/merge tool
+* [kchmviewer](http://kchmviewer.sourceforge.net/) —A .chm files (MS HTML help file format) viewer .
+* [cuneiform-qt](http://en.altlinux.org/Cuneiform-Qt) — QT4-based GUI for Cuneiform OCR.
+* [qdvdauthor](http://qdvdauthor.sourceforge.net) — 'Q' DVD-Author is a Qt-based DVD authoring suite.
+* [git-cola](http://git-cola.github.com/) — A powerful GUI for Git.
+* [cdcat](http://cdcat.sourceforge.net/) — CD/DVD/Media catalog software (QT based).
+
+
+
+### Security.
+* [PeerGuardian](http://sourceforge.net/projects/peerguardian/) —PeerGuardian is a privacy oriented firewall application (GUI). .
+
+
+### Games.
+* [yabause-qt ](http://yabause.org/) — A Sega Saturn emulator with QT interface.
+* [bsnes](http://byuu.org/bsnes/) — Super Nintendo Entertainment System (SNES) emulator focused on accuracy.
+* [nikki](http://joyridelabs.de/game/) — Nikki and the robots: A game where you take the role of Nikki and try to cross those evil plans on behalf of a secret organization.
+
 
 
 ## Needed applications/Qt alternatives
