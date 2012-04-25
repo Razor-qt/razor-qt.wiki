@@ -53,7 +53,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
 * [lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
 * [vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
-* [trimage](http://trimage.org) — A GUI based lossless image compressor..
+
 
 
 ### Web Browsers
