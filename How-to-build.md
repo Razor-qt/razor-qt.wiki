@@ -1,7 +1,5 @@
 This page is work in progress by 3rd party contributor. please refer [[How-to-compile-it]] for official documentation. Thanks.
 
-# How to build Razor-qt
-
 
 # Debian Unstable (Sid)
 ## Debian Unstable (Sid) dependencies
