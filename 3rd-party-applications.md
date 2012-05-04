@@ -119,6 +119,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Notes Managment
 * [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
+* [LoNote](http://code.google.com/p/lonote/) — A simple and fast note-taking application using Webkit engine and is written by PyQt.
 
 ### Utilities
 * [copyq](https://github.com/hluk/CopyQ) -clipboard manager with searchable and editable history.
