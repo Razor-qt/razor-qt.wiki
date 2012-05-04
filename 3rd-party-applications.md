@@ -187,7 +187,7 @@ functions
 * [qdvdauthor](http://qdvdauthor.sourceforge.net) — 'Q' DVD-Author is a Qt-based DVD authoring suite.
 * [git-cola](http://git-cola.github.com/) — A powerful GUI for Git.
 * [cdcat](http://cdcat.sourceforge.net/) — CD/DVD/Media catalog software (QT based).
-*[YaNMa](https://github.com/TheUglyDuckling/YaNMa) — Yet another NetworkManager applet written in PyQt.
+* [YaNMa](https://github.com/TheUglyDuckling/YaNMa) — Yet another NetworkManager applet written in PyQt.
 
 
 
