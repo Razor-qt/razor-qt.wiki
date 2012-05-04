@@ -178,7 +178,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [scantailor](http://scantailor.sourceforge.net) - Interactive post-processing tool for scanned pages
 * [Synkron](http://synkron.sourceforge.net/) - A folder synchronization tool
 * [coquillo](http://qt-apps.org/content/show.php/Coquillo?content=141896) - Edit metadata / tags of various audio formats like MP3, Ogg/Vorbis and FLAC.
-* [lrcshow-x](http://www.kde-apps.org/content/show.php?content=103055) - A lyrics plugins, supporting Amarok2, Qmmp, and other Linux Players with full dbus interface functions
+* [lrcshow-x](http://www.kde-apps.org/content/show.php?content=103055) - A lyrics plugins, supporting Amarok2, Qmmp, and other Linux Players with full dbus interface 
+functions
 * [qpxtool](http://qpxtool.sourceforge.net/) - Open Source Solution which intends to give you access to all available Quality Checks
 * [kdiff3](http://kdiff3.sourceforge.net/) — A file comparator/merge tool
 * [kchmviewer](http://kchmviewer.sourceforge.net/) —A .chm files (MS HTML help file format) viewer .
@@ -186,6 +187,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qdvdauthor](http://qdvdauthor.sourceforge.net) — 'Q' DVD-Author is a Qt-based DVD authoring suite.
 * [git-cola](http://git-cola.github.com/) — A powerful GUI for Git.
 * [cdcat](http://cdcat.sourceforge.net/) — CD/DVD/Media catalog software (QT based).
+*[YaNMa](https://github.com/TheUglyDuckling/YaNMa) — Yet another NetworkManager applet written in PyQt.
 
 
 
