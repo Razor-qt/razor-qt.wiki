@@ -6,14 +6,15 @@ list of packages required for running and/or building Razor
 * libmagic (usually part of the "file" package)
 
 ## Build
-* cmake
+* cmake (>=2.8)
 * git
-* Qt4 devel support
+* Qt4 devel (>=4.6)
 * gcc/g++
 * libmagic devel support
 * Doxygen (optional)
-* libpolkit-qt-1 development support if you want to build razor-policykit utility
+* libpolkit-qt-1 (>=0.99) development support if you want to build razor-policykit utility
 * libstatgrab development support for panel's cpu-monitor plugin
+* Qt4 Declarative (support in Qt4 >=4.7.1), if u plant to build razor-notification daemon
 
 ### Removed after 0.4.0
 
