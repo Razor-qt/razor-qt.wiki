@@ -14,7 +14,7 @@ list of packages required for running and/or building Razor
 * Doxygen (optional)
 * libpolkit-qt-1 (>=0.99) development support if you want to build razor-policykit utility
 * libstatgrab development support for panel's cpu-monitor plugin
-* Qt4 Declarative (support in Qt4 >=4.7.1), if u plant to build razor-notification daemon
+* Qt4 Declarative (support in Qt4 >=4.7.1), if you plant to build razor-notification daemon
 
 ### Removed after 0.4.0
 
