@@ -6,6 +6,14 @@
 * cpu monitor plugin for panel
 * more XDG standards implemented
 
+**Translations**
+
+* Spanish. Updated and improved for Venezuelan and complete at 100%.
+
+**Overall changes**
+
+* License clarification. Including GPL and LGPL licences in tarball.
+
 ## New in Razor-qt 0.4.1
 
 * New component: razor-policykit. A tool to integrate various policykit related tasks for razor session (run as different user etc.)
