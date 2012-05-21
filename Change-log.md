@@ -5,6 +5,7 @@
 * razor-lightdm-greeter
 * cpu monitor plugin for panel
 * more XDG standards implemented
+* new component: razor-notificationd. A tool to handle notifications over razor desktop.
 
 **Translations**
 
