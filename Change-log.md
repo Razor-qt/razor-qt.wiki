@@ -7,13 +7,14 @@
 * more XDG standards implemented
 * new component: razor-notificationd. A tool to handle notifications over razor desktop.
 
-**Translations**
-
-* Spanish. Updated and improved for Venezuelan and complete at 100%.
-
 **Overall changes**
 
 * License clarification. Including GPL and LGPL licences in tarball.
+* Session files over different flavors of WM removed. Now razor-session handles a default windowmanager depend of what are instaled. Users can configured in razor-config module.
+
+**Translations**
+
+* Spanish. Updated and improved for Venezuelan and complete at 100%.
 
 ## New in Razor-qt 0.4.1
 
