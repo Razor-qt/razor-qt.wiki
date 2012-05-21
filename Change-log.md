@@ -6,15 +6,17 @@
 * cpu monitor plugin for panel
 * more XDG standards implemented
 * new component: razor-notificationd. A tool to handle notifications over razor desktop.
+* new panel plugin: lm sensor applet.
 
 **Overall changes**
 
 * License clarification. Including GPL and LGPL licences in tarball.
 * Session files over different flavors of WM removed. Now razor-session handles a default windowmanager depend of what are instaled. Users can configured in razor-config module.
+* Split config session window, due new session autostart changes, featuring better system tray support.
 
 **Translations**
 
-* Spanish. Updated and improved for Venezuelan and complete at 100%.
+* Spanish. Updated and improved for Venezuelan and complete at 100%. Thanks PICCORO Lenz McKAY
 
 ## New in Razor-qt 0.4.1
 
