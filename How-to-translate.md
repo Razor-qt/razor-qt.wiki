@@ -5,6 +5,7 @@ _Top translations:_
 ***
 
 ## Introduction
+Translation over razorqt are manage through Transifex service.
 Transifex is a highly scalable localization platform with a focus on integrating well with the existing workflow of both translators and developers. It aims in making it dead-simple for content providers to receive quality translations from big translation communities, no matter where the project is hosted. 
 
 ## Goals
@@ -14,7 +15,22 @@ Transifex is a highly scalable localization platform with a focus on integrating
 * Encourage collaboration between developers and maintainers and thus, increase the language coverage of the participant projects 
 
 ## Bridge between your source code and translators
+Theres a scripts with this translation files are sync respect code source:
+* scripts/updateTsFiles.sh, - this update all ts.src files
+* scripts/updateTransifex.sh, - this update ./tx/config file
+
 Transifex acts like a bridge between your source code and translators. It doesn’t really matter what type of versioning control system is used to store the source code. All this tool needs to know is: where does the code live, who is entitled to work on translations, and if translations that are uploaded can be automatically committed upstream.
+
+###How sync translations.
+
+*sources -> transifex*
+   1. run updateTsFiles.sh  - this update all ts.src files
+   2. run updateTransifex.sh - this update ./tx/config file
+   3. run "tx push -s"   - this pushed ts.src & desktop.in files to
+   transifex
+
+*transifex -> sources*
+   1. run "tx pull -a" - this update ts & desktop files
 
 ## Workflow
 In order to translate Razor-qt components on transifex or upload translatione here you need to:
