@@ -130,6 +130,10 @@ _Example:_
 * If you need to include qplatformdefs.h, always include it as the first header file.
 * If you need to include qt_x11_p.h, always include it as the last header file.
 
+## Automatic code formatting script
+A shell script can be found at [scripts/astyle-razorqr.sh](https://github.com/Razor-qt/razor-qt/blob/master/scripts/astyle-razorqt.sh). It depends on [astyle](http://astyle.sourceforge.net/) => 1.24.
+It applies razor-qt coding style to all c, cpp and header files in and below the current directory.
+
 
 ## Other helpful documents
 * http://developer.qt.nokia.com/wiki/Coding_Conventions
