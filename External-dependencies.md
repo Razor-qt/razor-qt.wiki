@@ -12,6 +12,7 @@ none
 
 ## razor-panel
 * plugin _Screensaver_: for standard (openbox/lightweight window managers) **xscreensaver** installed and daemon running. For plasma-less KDE it's hanlded by KDE screensaver module.
+* plugin _Sensors_ : a binary lm_sensors and chip configured module loaded.
 
 ## razor-runner
 * <del>**bc**, the command line calculator installed to allow use math expressions.</de>
