@@ -1,4 +1,4 @@
-Developers please refers to [[How-to-compile-it]] for official documentation compilation.
+This page is by a 3rd party contributor. please refer [[How-to-compile-it]] for official documentation.
 
 In this page u can follow a "Any distribution" method or a "Debian" way. Razorqt can be build and install in few steps.
 
