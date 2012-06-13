@@ -1,4 +1,4 @@
-This page is work in progress by 3rd party contributor. please refer [[How-to-compile-it]] for official documentation. Thanks.
+Developers plese refers to [[How-to-compile-it]] for official documentation. Thanks.
 
 
 # Debian
