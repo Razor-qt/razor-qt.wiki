@@ -1,21 +1,42 @@
-list of packages required for running and/or building Razor
+# Dependencies for Razor-qt 0.4.1
+List of packages required for running and/or building Razor 0.4.1
 
-## Runtime
-* Qt4 (inluding QtDBus)
-* X11
+## Required
+### Runtime
+* Qt 4.6 or above (inluding QtDBus)
+* X11:
+ * libX11
+ * libXcomposite
+ * libXcursor
+ * libXdamage
+ * libXfixes
+ * libXrender
 * libmagic (usually part of the "file" package)
+* zlib
 
-## Build
+### Build
 * cmake (>=2.8)
-* git
-* Qt4 devel (>=4.6)
 * gcc/g++
+* Qt4 devel (>=4.6)
 * libmagic devel support
-* Doxygen (optional)
-* libpolkit-qt-1 (>=0.99) development support if you want to build razor-policykit utility
+* zlib devel support
+
+## Optional
+### Runtime
+* upower (shut down, reboot, suspend, etc.)
+* udisks (panel's removable media plugin)
+* polkit-qt (razor-policykit utility)
+
+### Build
+* Doxygen (API documentation)
+* libpolkit-qt-1 (>=0.99) development support (to build razor-policykit utility)
+* libstatgrab (panel's cpu-monitor plugin)
+
+# New in Git master (post 0.4.1)
+## Optional
+* LightDM with Qt4 support (for LightDM greeter)
+* lm_sensors (>=3.1.0) development support for panel's sensor-monitor plugin 
 * libstatgrab development support for panel's cpu-monitor plugin
-* lm-sensors (>=3.1.0) development support for panel's sensor-monitor plugin 
 
-### Removed after 0.4.0
-
+# Removed after 0.4.0
 * removed after 0.4.0: libudev - all is solved by DBUS
