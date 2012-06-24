@@ -2,7 +2,7 @@
 
 ## git master (0.4.2 or 0.5.0)
 
-* razor-lightdm-greeter
+* new component: razor-lightdm-greeter
 * new panel plugin: cpu monitor
 * more XDG standards implemented
 * new component: razor-notificationd. A tool to handle notifications over razor desktop
