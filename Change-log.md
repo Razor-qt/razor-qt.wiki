@@ -3,10 +3,11 @@
 ## git master (0.4.2 or 0.5.0)
 
 * razor-lightdm-greeter
-* cpu monitor plugin for panel
+* new panel plugin: cpu monitor
 * more XDG standards implemented
-* new component: razor-notificationd. A tool to handle notifications over razor desktop.
-* new panel plugin: lm sensor applet.
+* new component: razor-notificationd. A tool to handle notifications over razor desktop
+* new component: razor-openssh-askpass
+* new panel plugin: lm sensor applet
 
 **Overall changes**
 
