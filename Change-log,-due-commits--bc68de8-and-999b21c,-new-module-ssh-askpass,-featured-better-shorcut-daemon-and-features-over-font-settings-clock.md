@@ -8,6 +8,8 @@
 * new component: razor-notificationd. A tool to handle notifications over razor desktop
 * new component: razor-openssh-askpass
 * new panel plugin: lm sensor applet
+* new module ssh-askpass helper
+* featured the shorcut as now a service daemon into razorqt library
 
 **Overall changes**
 
@@ -18,6 +20,10 @@
 **Translations**
 
 * Spanish. Updated and improved for Venezuelan and complete at 100%. Thanks PICCORO Lenz McKAY
+
+**Panel**
+
+* featured improve fonts settings
 
 ## New in Razor-qt 0.4.1
 
