@@ -5,8 +5,9 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ## Desktop
 
 ### Media Players
+* [smplayer](http://smplayer.sourceforge.net/) — the original fully-featured Qt4 frontend for mplayer/mplayer2
 * [smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
-* [umplayer](http://www.umplayer.com/) — Frontend for mplayer
+* [umplayer](http://www.umplayer.com/) — Frontend for mplayer. Fork of SMPlayer.
 * [vlc](http://www.videolan.org/vlc/) — Standalone media player
 
 ### Music Players
@@ -23,7 +24,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Image Viewers
 * [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
-* [photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerfull and highly configurable image viewer.
+* [photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerful and highly configurable image viewer.
 * [limoo](http://getsilicon.org/limoo/) - An Image viewer, created using QML, Qt and C++
 * [qiviewer](http://code.google.com/p/qiviewer/) - A Qt image viewer, designed to be fast and lightweight.
 
