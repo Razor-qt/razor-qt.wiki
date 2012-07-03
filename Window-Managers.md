@@ -45,4 +45,5 @@ Works
 
 ##i3WM
 Works.
-But Razor-Desktop would also be put in a container.
+But Razor-Desktop would be put in a container.
+i3's panel which contains a system-tray and make the system-tray of Razor-Panel doesn't work would also show on desktop.
