@@ -42,3 +42,7 @@ Panel is duplicated by icewm's one (toplevel).
 
 ## Compiz
 Works
+
+##i3WM
+Works.
+But Razor-Desktop would also be put in a container.
