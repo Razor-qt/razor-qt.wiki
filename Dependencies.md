@@ -3,7 +3,7 @@ List of packages required for running and/or building Razor 0.4.1
 
 ## Required
 ### Runtime
-* Qt 4.7 or above (inluding QtDBus)
+* Qt 4.6 or above (inluding QtDBus)
 * X11:
  * libX11
  * libXcomposite
