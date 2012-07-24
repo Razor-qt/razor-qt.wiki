@@ -1,12 +1,12 @@
-**Note:** Package names should follow target distro guidelines. This documentation provides coordination frame to keep package naming as unified as possible.
+**Note:** Package names should follow target distro guidelines. This documentation provides a coordination frame to keep package naming as unified as possible.
 
 **Note:** Package names in this document are marked as italic text. Example: _razorqt-desktop_
 
-## Links to packaking environments
+## Links to packaging environments
 
-* RPM: [QtDesktop build service repository](https://build.opensuse.org/package/files?package=razor&project=home%3ATI_Eugene%3AQtDesktop)
+* RPM: [QtDesktop build service repository](https://build.opensuse.org/package/show?package=razorqt&project=X11%3AQtDesktop)
 * DEB: in progress
-* eBuild: n/a
+* ebuild: [Gentoo "qt" overlay](https://gitorious.org/gentoo-qt/qt)
 
 ## Meta packages
 
@@ -26,7 +26,6 @@ Packages with appropriate source code repository content.
 * _razorqt-power_
 * _razorqt-runner_
 * _razorqt-session_ - should use openbox as a dependency
-* _razorqt-config_
 
 ## Libraries and various data files
 
