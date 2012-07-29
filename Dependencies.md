@@ -17,7 +17,7 @@ List of packages required for running and/or building Razor 0.4.1
 ### Build
 * cmake (>=2.8)
 * gcc/g++
-* Qt4 devel (>=4.7)
+* Qt4 devel (>=4.6)
 * libmagic devel support
 * zlib devel support
 
@@ -37,6 +37,7 @@ List of packages required for running and/or building Razor 0.4.1
 * LightDM with Qt4 support (for LightDM greeter)
 * lm_sensors (>=3.1.0) development support for panel's sensor-monitor plugin 
 * libstatgrab development support for panel's cpu-monitor plugin
+* alsa devel (for razor volume icon) or pulseaudio
 
 # Removed after 0.4.0
 * removed after 0.4.0: libudev - all is solved by DBUS
