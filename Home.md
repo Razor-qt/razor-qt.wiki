@@ -1,6 +1,7 @@
 Razor is a toolbox-like desktop-environment. While trying to feature everything a modern desktop has to offer (panel, session, desktop) it lets the user choose what to use.
 
 ## For users and packagers
+* [[User Documentation]]
 * [[Licensing policy]]
 * [[Window Managers]]
 * [[3rd Party Applications]] - suggested 3rd party apps to complete Qt based "fully featured" desktop
