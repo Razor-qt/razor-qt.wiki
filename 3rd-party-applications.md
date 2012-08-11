@@ -205,7 +205,7 @@ functions
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
-* <del>Notification handler ([qtnotifydaemon](http://qt-apps.org/content/show.php/qtnotifydaemon?content=143690))</del> part of razor core since Mar. 2012
+* Font viewer
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
 * CD/USB ISO burner (like k3b)
 * hex editor (For developers), see [qhexedit2](http://qhexedit2.googlecode.com/)
