@@ -42,7 +42,7 @@ In this page u can follow a "Any distribution" method or a "Debian" way. Razorqt
 ## Installing prerequisites
 Software dependences can be installed as root  in a opened console by running this command:
 ```
-apt-get install cmake libqt4-dev libmagic-dev libxrender-dev libxcomposite-dev, libxdamage-dev, libqt4-dbus \
+apt-get install cmake libqt4-dev libmagic-dev libxrender-dev libxcomposite-dev libxdamage-dev libqt4-dbus \
  libqt4-webkit  libxcursor-dev zlib1g-dev libstatgrab-dev libqt4-xml libsensors4-dev
 ```
 For testing or unstable u can also/must run:
