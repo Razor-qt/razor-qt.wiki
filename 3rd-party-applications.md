@@ -9,6 +9,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
 * [umplayer](http://www.umplayer.com/) — Frontend for mplayer. Fork of SMPlayer.
 * [vlc](http://www.videolan.org/vlc/) — Standalone media player
+* [CMPlayer](http://code.google.com/p/cmplayer/) —  A multimedia player which (ultimately) does not requre any complex configure or something for Linux and Mac OS X.
 
 ### Music Players
 * [Clementine](http://www.clementine-player.org/) — modern music player and library organiser inspired by Amarok 1.4.
