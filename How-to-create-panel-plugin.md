@@ -66,6 +66,7 @@ To display a list of available plugins, the panel need to know what plugins are 
 Finally it came to code. Plugin - is class inherited from RazorPanelPlugin. Which inherited from QWidget.
 Create 2 files - razorhelloworld.h and razorhelloworld.cpp. They are not large so I cite them completely.
 
+```
 razorqt-panel/plugin-helloworld/razorhelloworld.h
     01 /* BEGIN_COMMON_COPYRIGHT_HEADER
     02  * (c)LGPL2+
@@ -119,8 +120,9 @@ razorqt-panel/plugin-helloworld/razorhelloworld.h
     50 EXPORT_RAZOR_PANEL_PLUGIN_H
     51
     52 #endif // RAZORHELLOWORLD_H
+```
 
-
+```
 razorqt-panel/plugin-helloworld/razorhelloworld.cpp
 
     01 /* BEGIN_COMMON_COPYRIGHT_HEADER
@@ -173,6 +175,7 @@ razorqt-panel/plugin-helloworld/razorhelloworld.cpp
     46 {
     47     QMessageBox::information(0, tr("Panel"), tr("Hello, World!"));
     48 }
+```
 
 The first 26 lines - the license, it's preferable to use LGPL2+ as the most liberal of the GPL.
 
