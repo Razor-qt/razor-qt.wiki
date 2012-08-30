@@ -27,7 +27,7 @@ Packages with appropriate source code repository content.
 
 * _razorqt-about_
 
-Summary: Razor-qt "about" application
+Summary: GUI to provide basic info about DE
 
 Description: A tool to display Razor-qt version, license, and technical
  background.
@@ -38,8 +38,8 @@ Summary: Razor-qt running application switcher
 
 Description: Desktop Independent Alt-Tab window switcher from Razor-qt,
  it was written for Razor-qt but it can be used standalone as well.
- This application switcher relies on window manager integration
- and works depending on shortcut integration.
+ This application switcher supplements or replaces native window
+ manager (if available) so it should be enabled in config first.
  This package is part of the Razor-qt.
 
 * _razorqt-autosuspend_
@@ -52,7 +52,7 @@ Description: The end-user application for LID or power management
 
 * _razorqt-config_
 
-Summary: Razor-qt config tools applications
+Summary: Razor-qt config tools
 
 Description: The Razor-qt user interface for configuring the
  aspects and applications of the Razor-qt desktop.
@@ -78,7 +78,7 @@ Description: The Razor-qt global keyboard shortcuts desktop tool
 
 * _razorqt-lightdm-greeter_
 
-Summary: LightDM greeter that uses the Razor-qt (QT based) lib kit.
+Summary: LightDM greeter that uses the Razor-qt (Qt based) lib kit
 
 Description: A LightDM greeter that uses the Razor-qt and Qt libraries,
  it was written for Razor-qt but it can be used standalone as well.
@@ -95,17 +95,17 @@ Description: Desktop Independent notifications daemon from Razor-qt,
 
 * _razorqt-openssh-askpass_
 
-Summary: Razor-Qt openssh ask password interface
+Summary: Razor-qt openssh ask password interface
 
 Description: Desktop Independent ssh ask password interface from Razor-qt,
  it was written for Razor-qt but it can be used standalone as well.
  This application relies on desktop environment integration
  and works depending on it, for that please read docs.
- This package is part of the Razor-Qt.
+ This package is part of the Razor-qt.
 
 * _razorqt-panel_ 
 
-Summary: Razor-qt desktop panel and its plugins
+Summary: Razor-qt panel and its plugins
 
 Description: Desktop Independent panel component from Razor-qt desktop.
  Package contains growing list of built in plugins for daily use.
@@ -114,7 +114,7 @@ Description: Desktop Independent panel component from Razor-qt desktop.
 
 * _razorqt-policykit-agent_
 
-Summary: lightweight PolicyKit agent primarily
+Summary: A lightweight PolicyKit agent/user interface
 
 Description: A Qt based PolicyKit agent. It provides a simple agent primarily
  for the usage of Razor-qt desktop or any other desktop.
@@ -138,22 +138,21 @@ Description: The quick launch and runner tool for launching applications.
  pressing the Alt + F2 key combination.
  This package is part of the Razor-qt.
 
-* _razorqt-session_ - should use openbox as a dependency
+* _razorqt-session_
 
-## Libraries and various data files
-
-* _razorqt-session_: including /etc/xdg/autostart/razor*.desktop
-
-Summary: Razor-qt desktop session manager
+Summary: Razor-qt session manager
 
 Description: The Razor-qt session manager handles the Razor-qt components
  initialization and startup, it is an essential part of
  the Razor-qt as a Desktop Environment.
  This package is part of the Razor-qt.
+ 
+
+## Libraries and various data files
 
 * _razorqt-data_: themes, graphics from razorqt-resources subdir. It should be used as a dependency for all packages in "end user" category
 
-Summary: shared data files for the Razor-qt
+Summary: Razor-qt resources and shared data
 
 Description: This package contains the architecture-independent shared
  data files needed for the Razor-qt desktop environment.
