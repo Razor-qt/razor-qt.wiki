@@ -1,39 +1,56 @@
 # Change log
 
-## git master (0.5.0 and +)
+## git master
+
+## New in Razor-qt 0.5.0
 
 * new component: razor-lightdm-greeter for lightdm greeter on razorqt/qt4 based desktop
 * new component: razor-notificationd. A tool to handle notifications over razor desktop
-* new module razor-openssh-askpass helper
-* new module razor-confupdate for update older config files
-* new module razor-appeareance gui for suppor config theming
-* new component featured the shorcut as now a service daemon into razorqt library
+* new component: razor-openssh-askpass helper
+* new component: razor-confupdate for update older config files
+* new component: razor-appeareance gui for suppor config theming
+* new component: razor-globalkeyshortcuts for keyboard shortcut configuration
 
 **Overall changes**
 
+* many bugfixes
 * razor-about was improved with system tech info embebed.
-* Rework of dektop module and sesion configurator, now desktop icons and related plugins work in any qt4 build environment.
 * License clarification. Including GPL and LGPL licences in tarball.
-* Session files over different flavors of WM removed. Now razor-session handles a default windowmanager depend of what are instaled. Users can configured in razor-config module.
+* Session files over different flavors of WM removed. Now razor-session handles a default windowmanager depending on what's installed. Users can configure it in the razor-config module later.
 * Split config session window, due new session autostart changes, featuring better system tray support.
 * more XDG standards implemented, also implements an autostart mechanish in freedesktop style.
 * new implementation of config files, there's a new module that help to migrate olders config files
+* nicer razor-config app layout
+* better integration with window managers from fvwm family
 
-**Translations**
+**Desktop**
 
-* Spanish (Venezuela). PICCORO.
+* Architecture changes to prevent RTTI related crashes and suppor for all Qt versions.
+* Huge performance optimizatons.
+* new desktop widget: notepad
 
 **Panel**
 
 * new panel plugin: cpu monitor applet
 * new panel plugin: lm sensor applet
 * new panel plugin: volume control applet that supports alsa or pulseaudio
+* new panel plugin: color picker
+* new panel plugin: network monitor
 * featured improve fonts settings
 * featured auto size.
+
+**Runner**
+
+* Support for VirualBox machines control
 
 **Themes**
 
 * implementens new way of handle sizes and layouts, fixed and refresh all themes
+
+**Translations**
+
+* Spanish (Venezuela). PICCORO.
+
 
 ## New in Razor-qt 0.4.1
 
