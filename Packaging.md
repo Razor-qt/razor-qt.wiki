@@ -119,7 +119,7 @@ Summary: A lightweight PolicyKit agent/user interface
 
 Description: A Qt based PolicyKit agent. It provides a simple agent primarily
  for the usage of Razor-qt desktop or any other desktop.
- It was written for Razor-qt DE but can be used standalone
+ It was written for Razor-qt DE but it can be used standalone as well.
  This package is part of the Razor-qt.
 
 * _razorqt-power_
@@ -182,4 +182,3 @@ Description: This package provides the libraries and binaries that are shared am
 Summary: Qt implementation of the XDG Specifications
 
 Description: This library implements functions of the XDG Specifications in Qt.
-
