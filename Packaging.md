@@ -15,7 +15,8 @@
 Description: Razor-qt desktop environment
 
 Summary: Razor-qt is an advanced, easy-to-use, and fast desktop environment
- based on Qt technologies. Unlike desktop environments, Razor-qt
+ based on Qt technologies. It has been tailored for users who value simplicity,  
+ speed, and an intuitive interface. Unlike desktop environments, Razor-qt
  also works fine with weak machines and low requirements software.
  This metapackage provides all the components of Razor-qt.
 
@@ -181,5 +182,4 @@ Description: This package provides the libraries and binaries that are shared am
 Summary: Qt implementation of the XDG Specifications
 
 Description: This library implements functions of the XDG Specifications in Qt.
-
 
