@@ -26,6 +26,7 @@ List of packages required for running and/or building Razor 0.4.1
 * upower (shut down, reboot, suspend, etc.)
 * udisks (panel's removable media plugin)
 * polkit-qt (razor-policykit utility)
+* xscreensaver or any other screen locker supported by xdg-screensaver
 
 ### Build
 * Doxygen (API documentation)
