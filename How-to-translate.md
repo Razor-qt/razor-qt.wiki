@@ -1,7 +1,7 @@
-If you want to help translate we will be glad to see you in our [translation team](https://www.transifex.net/projects/p/razor-qt/) on Transifex server.
+If you want to help translate we will be glad to see you in our [translation team](https://www.transifex.com/projects/p/razor-qt/) on Transifex server.
 
 _Top translations:_
-![Translation status](https://www.transifex.net/projects/p/razor-qt/chart/image_png)
+![Translation status](https://www.transifex.com/projects/p/razor-qt/chart/image_png)
 ***
 
 ## Introduction
@@ -42,8 +42,8 @@ In order to translate Razor-qt components on transifex or upload translatione he
 If you are responsible for managing one of the language teams or just want to make sure you know what is happening with the project as a whole, you can choose to be notified every time someone reserves a file for translation, writes down a comment, reviews someone’s work, or a commit takes place. Since people will have to reserve a file for translation, you can make sure that no two people work on the same file at the same time, in the end saving time, headaches and redundancy. Best of all, since your work can be committed automatically when you upload your translation, you can see in real time your progress and that of your teammates.
 
 ## Links
-Razor-qt in Transifex: https://www.transifex.net/projects/p/razor-qt/
+Razor-qt in Transifex: https://www.transifex.com/projects/p/razor-qt/
 
-Transifex Help Pages: http://help.transifex.net/
+Transifex Help Pages: http://help.transifex.com/
 
-Transifex Client manual: http://help.transifex.net/features/client/index.html
+Transifex Client manual: http://help.transifex.com/features/client/index.html
