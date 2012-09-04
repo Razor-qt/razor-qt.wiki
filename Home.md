@@ -6,8 +6,7 @@ Razor is a toolbox-like desktop-environment. While trying to feature everything 
 * [[Window Managers]]
 * [[3rd Party Applications]] - suggested 3rd party apps to complete Qt based "fully featured" desktop
 * [[How to build]]
-* [[Dependencies]] - hard dependencies - for building and running it.
-* [[External Dependencies]] - soft/runtime/optional dependencies. Razor works without it but some functionality is limited.
+* [[Dependencies]] - for building and running it.
 * [[Change log]] - Razor-qt changelog.
 
 ## For translators
