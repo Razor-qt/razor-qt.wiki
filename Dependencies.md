@@ -37,6 +37,7 @@ List of packages required for running and/or building Razor 0.4.1
 ## Optional
 * LightDM with Qt4 support (for LightDM greeter)
 * lm_sensors (>=3.1.0) development support for panel's sensor-monitor plugin 
+* panel plugin Sensors : a binary lm_sensors and chip configured module loaded.
 * libstatgrab development support for panel's cpu-monitor plugin
 * alsa devel (for razor volume icon) or pulseaudio
 
