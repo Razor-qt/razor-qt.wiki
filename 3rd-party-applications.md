@@ -198,6 +198,8 @@ functions
 
 
 ### Games.
+* [PEG-E](http://gottcode.org/peg-e/) - solitare game where you jump over pieces in order to remove them from the board.
+* [Hugor loader](https://www.assembla.com/code/hugor/git/nodes) - Hugor is a cross-platform port of the Hugo Engine eaning which you can load and play adventure games created with Kent Tessman’s Hugo authoring system.
 * [yabause-qt ](http://yabause.org/) — A Sega Saturn emulator with QT interface.
 * [bsnes](http://byuu.org/bsnes/) — Super Nintendo Entertainment System (SNES) emulator focused on accuracy.
 * [nikki](http://joyridelabs.de/game/) — Nikki and the robots: A game where you take the role of Nikki and try to cross those evil plans on behalf of a secret organization.
