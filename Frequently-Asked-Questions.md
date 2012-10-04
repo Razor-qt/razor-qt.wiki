@@ -1,3 +1,11 @@
+***
+# How do I customise the task manager ?
+Right-click on an empty space on the task manager and click "Configure."
+You will be presented with a window allowing you to select
+* Show windows from current desktop
+* Show windows form all desktops
+* Button style (Icon and text, Icon only, or Text only)
+* Max button width
 
 ***
 # How do I add a application to the quicklaunch panel
