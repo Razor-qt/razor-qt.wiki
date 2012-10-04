@@ -1,4 +1,12 @@
 ***
+# How can I change the window manager ?
+razor-qt is a [Desktop_environment](https://en.wikipedia.org/wiki/Desktop_environment) that runs on top of a [Window Manager](https://en.wikipedia.org/wiki/Window_manager) that runs on top of [X Windows](https://en.wikipedia.org/wiki/X_window_system). Razor-qt works with various Window managers, most of Razor developers use Openbox, but it's not a problem to take any modern WM from fwwm2 to kwin (yes, KDE without Plasma Desktop is possible too).
+
+You can set your preferred WM in:
+
+    Menu > Preferences > Razor-qt settings > Razor Session Configuration 
+
+***
 # How do I customise the task manager ?
 Right-click on an empty space on the task manager and click "Configure."
 You will be presented with a window allowing you to select
@@ -13,7 +21,7 @@ You can simply drag and drop applications to the quick launch panel from the mai
 
 For example if you wish to add the `qtFM` file manager to the panel you first need to locate it in the menu.
  
-    Razor Menu -> Accessories -> qtFM (Qt File Manager) 
+    Razor Menu > Accessories > qtFM (Qt File Manager) 
 
 The drag it down to the panel.
 
