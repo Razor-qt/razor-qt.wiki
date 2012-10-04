@@ -1,5 +1,17 @@
 
 ***
+# How do I add a application to the quicklaunch panel
+You can simply drag and drop applications to the quick launch panel from the main menu.
+
+For example if you wish to add the `qtFM` file manager to the panel you first need to locate it in the menu.
+ 
+    Razor Menu -> Accessories -> qtFM (Qt File Manager) 
+
+The drag it down to the panel.
+
+You can change order of the items on the quicklaunch panel by right clicking on the icon you wish to move and select either `Move left` or `Move right`
+
+***
 # How do I change the date and time format in the clock ?
 You can right click on the clock plugin and select `clock` then `Configure`. The Razor Clock settings window then presents a number of options including
 * Show seconds
