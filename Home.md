@@ -9,6 +9,7 @@ Razor is a toolbox-like desktop-environment. While trying to feature everything 
 * [[Dependencies]] - for building and running it.
 * [[Change log]] - Razor-qt changelog.
 * [[Razor-confupdate]] - Razor-confupdate README
+* [[Frequently Asked Questions]] 
 
 ## For translators
 * [[How to translate]]
