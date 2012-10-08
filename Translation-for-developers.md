@@ -32,7 +32,7 @@ add_executable(razor-foo
 install(TARGETS razor-foo RUNTIME DESTINATION bin)
 ```
 
-# Adding translations to cmake.
+## Adding translations to cmake.
 The first is you need is to check that the CMakeList has a _project(razor-foo)_ directive.
 
 In order to do the translation, cmake must have the following information:
@@ -77,4 +77,43 @@ add_executable(
     ${razor-foo_QM_FILES}
 )
 ```
+
+## Creating TS.SRC file
+We need to create _translations/foo.ts.src_ file. It contains the all translatable string. We will upload this file on transifex server later.
+```
+cd build;
+cmake .. && make UpdateTsFiles
+```
+In the future, you can use 'make UpdateTsFiles' command for update the all .ts files, after the sources was changed.
+
+## Updating .tx/config file
+The server uses a configuration file .tx/config. We need to update it. Run the command:
+```
+make UpdateTxFile
+```
+
+## Uploading TS.SRC on transifex
+Now we can upload files to transifex.com
+```
+tx push -s -r razor-qt.razor-foo
+```
+for only razor-foo, or
+```
+tx push -s 
+```
+fo all sources files. See `tx help push` for more information.
+
+## Update translation files.
+Time passes, and translations for your program is ready. Now we have to download them to the source tree.
+```
+tx pull -a -r razor-qt.razor-foo 
+```
+for only razor-foo, or
+```
+tx pull -a 
+```
+fo all translation files. 
+Now when you run the _make && make install_, the .qm files will be installed in the _/usr/share/razor/razor-foo_ directory.
+
+
 
