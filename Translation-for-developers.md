@@ -112,7 +112,13 @@ for only razor-foo, or
 ```
 tx pull -a 
 ```
-fo all translation files. 
+for all translation files.
+
+**Note:** Since tx uses timestamps to determine when to fetch translation files, in some cases translations could be missed (for example, if the git repository was checked out after the translation was made). To ensure that all translation files really get fetched, use:
+```
+tx pull -a -f
+```
+
 Now when you run the _make && make install_, the .qm files will be installed in the _/usr/share/razor/razor-foo_ directory.
 
 
