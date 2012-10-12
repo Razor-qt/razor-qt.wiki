@@ -1,4 +1,4 @@
-`razor-openssh-askpass` is a helper application to handle SSH requests for username/password in the nice GUI environment. This module is not mandatory for common desktop usage but it's highly important for system administrators and/or developers. That's the reason why is the integration in RazorQt disabled by default.
+`razor-openssh-askpass` is a helper application to handle SSH requests for username/password in the nice GUI environment. This module is not mandatory for common desktop usage but it's highly important for system administrators and/or developers. That's the reason why is the integration in Razor-qt disabled by default.
 
 At first you need to let know the system you want to use GUI. It's usually done by using the `SSH_ASKPASS` system environment variable. In our case it will be:
 
