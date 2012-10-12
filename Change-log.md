@@ -49,7 +49,7 @@
 
 **Translations**
 
-* Spanish (Venezuela). PICCORO.
+* Many translations added.
 
 
 ## New in Razor-qt 0.4.1
