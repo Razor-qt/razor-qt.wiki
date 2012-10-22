@@ -155,5 +155,5 @@ It applies razor-qt coding style to all c, cpp and header files in and below the
 
 ## Other helpful documents
 
-* http://developer.qt.nokia.com/wiki/Coding_Conventions
+* http://qt-project.org/wiki/Coding-Conventions
 * http://doc.qt.nokia.com/qq/qq13-apis.html
