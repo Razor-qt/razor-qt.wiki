@@ -2,6 +2,12 @@
 
 ## git master
 
+## New in Razor-qt 0.5.1
+* Updated license headers
+* Fixed memory leak in razor-desktop when theme is changed
+* Updated translations
+
+
 ## New in Razor-qt 0.5.0
 
 * new component: razor-lightdm-greeter for lightdm greeter on razorqt/qt4 based desktop
@@ -111,6 +117,5 @@
 **Session**
 
 * Session: default applications and environment variables settings.
-
 
 
