@@ -205,7 +205,7 @@ Run building and instalation:
 
 You can check the plugin by running a new panel and specify a separate configuration file (the panel will automatically create it):
 
-    $ Razor-panel testplugin
+    $ razor-panel testplugin
 
 The panel will be empty and thin, do not overlook it. You can add the plugin via popup menu and enjoy :)
 
