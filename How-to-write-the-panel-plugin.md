@@ -196,13 +196,13 @@ Line 31 in the .H file - Including a header file IRazorPanelPlugin.
 
 Constructor (lines 38 in the .H and 33-35 in the .CPP) - you do not have to worry about the parameters, IRazorPanelPlugin process the parameters yourself.
 
-For user plugin is a some visual widget on the panel. The `widget()` method retuns pointer on it. In the our case it's a QToolButton (line 40 in the .H and 41-44 in the .CPP). This method calls only once, so you are free to return pointer on class member, or create widget on a fly. 
+From users point of view plugin is a some visual widget on the panel. The `widget()` method retuns pointer to it. In the our case it's a QToolButton (line 40 in the .H and 41-44 in the .CPP). This method called only once, so you are free to return pointer on class member, or create widget on the fly. 
 
-The `themeId()` (line 41 in the .H) must returns the string that used in the theme QSS file. Theme author may write sometig like `#TeaTime { border: 1px solid red; }` for set custom border for the TeaTime plugin.
+The `themeId()` (line 41 in the .H) returns the string that is used in the theme QSS file. Theme author may write something like `#TeaTime { border: 1px solid red; }` to set custom border for the TeaTime plugin.
 
-An interesting function is `flags()` (42 .H), it returns a set of flags for your plugin, now there are only 2 of the flag:
+An interesting function is `flags()` (42 .H), it returns a set of flags for your plugin, for now there are only 2 flags:
 
-* PreferRightAlignment - when a user adds a plugin to the panel, it can be added, or left or right. This flag is used only when the plugin is add to the pael. Later the user settings will be used. Most likely you need to set it.
+* PreferRightAlignment - when a user adds a plugin to the panel, it can be added on the left side or on the right. This flag is used only when the plugin is added to the panel. Later the user settings will be used. Most likely you need to set it.
 * HaveConfigDialog - plug-in has a settings dialog, in this tutorial we don't have it.
 
 Every plugin must has the loader. Loader (48-54 .H) is very simple class with only one method `instance()`. You can copy-paste code, all you should to do is change the name of the created class (53 .H).
