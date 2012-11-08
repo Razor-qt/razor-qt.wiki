@@ -1,5 +1,5 @@
-# Dependencies for Razor-qt 0.4.1
-List of packages required for running and/or building Razor 0.4.1
+# Dependencies for Razor-qt 0.5
+List of packages required for running and/or building Razor 0.5.x
 
 ## Required
 ### Runtime
@@ -23,7 +23,8 @@ List of packages required for running and/or building Razor 0.4.1
 
 ## Optional
 ### Runtime
-* upower (shut down, reboot, suspend, etc.)
+* consolekit (shut down, reboot)
+* upower (suspend, hibernate)
 * udisks (panel's removable media plugin)
 * polkit-qt (razor-policykit utility)
 * xscreensaver or any other screen locker supported by xdg-screensaver
@@ -31,15 +32,13 @@ List of packages required for running and/or building Razor 0.4.1
 ### Build
 * Doxygen (API documentation)
 * libpolkit-qt-1 (>=0.99) development support (to build razor-policykit utility)
-* libstatgrab (panel's cpu-monitor plugin)
-
-# New in Git master (post 0.4.1)
-## Optional
 * LightDM with Qt4 support (for LightDM greeter)
-* lm_sensors (>=3.1.0) development support for panel's sensor-monitor plugin 
-* panel plugin Sensors : a binary lm_sensors and chip configured module loaded.
-* libstatgrab development support for panel's cpu-monitor plugin
-* alsa devel (for razor volume icon) or pulseaudio
+* alsa devel or pulseaudio (for razor volume icon)
+* libstatgrab devel (panel's CPU and Network Monitor plugins)
+* lm_sensors (>=3.1.0) development support for panel's Sensors plugin
+
+# New in Git master (post 0.5)
+(none)
 
 # Removed after 0.4.0
 * removed after 0.4.0: libudev - all is solved by DBUS
