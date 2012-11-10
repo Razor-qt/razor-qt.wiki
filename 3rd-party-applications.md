@@ -138,6 +138,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Top](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=Top&full=1) — windowed version of the console top command.
 * [Taskbar](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=taskbar&full=1) — a transparent taskbar to collect users favorite applications and run them in a simple click.
 * [Transparency](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=transparency&full=1) —  a set of transparent applications.
+* [Razor XRandr](https://github.com/zballina/razorxrandr) — Clone of Randr of System Settings KDE, based solely on Qt libraries.
 
 ### eBook Managers & Readers
 * [Calibre](http://calibre-ebook.com/) — Ebook management application.
