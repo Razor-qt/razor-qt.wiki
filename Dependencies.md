@@ -38,7 +38,8 @@ List of packages required for running and/or building Razor 0.5.x
 * lm_sensors (>=3.1.0) development support for panel's Sensors plugin
 
 # New in Git master (post 0.5)
-(none)
+## Optional
+* ICU (for worldclock plugin)
 
 # Removed after 0.4.0
 * removed after 0.4.0: libudev - all is solved by DBUS
