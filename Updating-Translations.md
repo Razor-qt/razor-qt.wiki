@@ -45,7 +45,7 @@ $ tx pull -f -l la_NG
 
 If you would like to update all languages, run:
 ```
-$ rx pull -a -f
+$ tx pull -a -f
 ```
 
 **Warning:** Pulling all the translations can take over 30 minutes.
