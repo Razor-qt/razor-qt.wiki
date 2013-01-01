@@ -45,7 +45,8 @@ If you wish to have a different format, for example "2012-10-04" for date and "1
 Further information on the format can be found [here](https://qt-project.org/doc/qt-4.8/qdatetime.html#fromString-2)
 
 # How do I change the time in the clock to display other time zones ?
-Unfortunately the clock applet can only display local times [issue](https://github.com/Razor-qt/razor-qt/issues/427)
+Unfortunately the clock applet can only display local times [issue](https://github.com/Razor-qt/razor-qt/issues/427).
+
 There is also "worldclock" panel plugin which supports multiple time zones, but it requires additional external library ICU and therefore its presence on all systems is not guaranteed.
 
 # When I click on menu in the mount plugin disk is opened in the browser. 
