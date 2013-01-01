@@ -46,6 +46,7 @@ Further information on the format can be found [here](https://qt-project.org/doc
 
 # How do I change the time in the clock to display other time zones ?
 Unfortunately the clock applet can only display local times [issue](https://github.com/Razor-qt/razor-qt/issues/427)
+There is also "worldclock" panel plugin which supports multiple time zones, but it requires additional external library ICU and therefore its presence on all systems is not guaranteed.
 
 # When I click on menu in the mount plugin disk is opened in the browser. 
 This is a bug in the xdg-utils, this bug was fixed on last stable version of it. So ask maintainers to update package in the your distributive.
