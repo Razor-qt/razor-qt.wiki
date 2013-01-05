@@ -64,7 +64,7 @@ To display a list of available plugins, the panel need to know what plugins are 
 Type=Service
 ServiceTypes=RazorPanel/Plugin
 Name=Tea Time
-Comment=A time to have a cup of tea remainder.
+Comment=A time to have a cup of tea reminder.
 ```
 
 ## Code.
