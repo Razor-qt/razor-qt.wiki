@@ -3,6 +3,18 @@
 ## git master
 
 ## New in Razor-qt 0.5.1
+* Full translation support and translation updates.
+* First day of week detected correctly on systems with Qt older than 4.8.
+* Mount plugin will now display volume sizes correctly and is more efficient.
+* Razor can now use systemd directly to shutdown/supend/etc.
+* Themes were improved to work well with dark Qt color schemes.
+* The bug that caused creation of ~/razor and ~/.razor directories was fixed. (If you have such directories, it's safe to delete them)
+* Notepad plugin resizes correctly
+* Prevent running Razor Session without WM
+* Config center icon text wrapping improved
+
+
+## New in Razor-qt 0.5.1
 * Updated license headers
 * Fixed memory leak in razor-desktop when theme is changed
 * Updated translations
