@@ -2,7 +2,7 @@
 
 ## git master
 
-## New in Razor-qt 0.5.1
+## New in Razor-qt 0.5.2
 * Full translation support and translation updates.
 * First day of week detected correctly on systems with Qt older than 4.8.
 * Mount plugin will now display volume sizes correctly and is more efficient.
