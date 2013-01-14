@@ -68,7 +68,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Email Client
 * [Trojita](http://trojita.flaska.net/) -  An  IMAP email client
 
-### IM apps
+### IM/IRC clients
+* [Quassel](http://quassel-irc.org/) — Daemon-based IRC client 
 * [Psi](http://psi-im.org/) — IM app (XMPP only; slow development)
 * [QutIM](http://qutim.org/) — IM app (XMPP + other protocols)
 * [Kadu](http://kadu.im/) —  XMPP and Gadu-Gadu IM.
