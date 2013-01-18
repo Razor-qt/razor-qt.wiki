@@ -58,8 +58,8 @@ To display a list of available plugins, the panel need to know what plugins are 
     [Desktop Entry]
     Type=Service
     ServiceTypes=RazorPanel/Plugin
-    Name=Hell World
-    Comment=A "hello world" super plugin.
+    Name=Hello World
+    Comment=A "hello world" plugin.
     
 
 ## Code.
