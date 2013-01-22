@@ -127,7 +127,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Utilities
 * [copyq](https://github.com/hluk/CopyQ) -clipboard manager with searchable and editable history.
-* [TinyMount](https://github.com/limansky/tinymount) - TinyMount is a little GUI tool for mount/unmount devices, using UDisks and Qt.
+* [TinyMount](https://github.com/limansky/tinymount) - is a little GUI tool for mount/unmount devices, using UDisks and Qt.
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
 * [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
