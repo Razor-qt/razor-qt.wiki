@@ -58,3 +58,12 @@ Just now you can fix it run the next commands
 $ xdg-mime default dolphin.desktop application/x-directory
 $ xdg-mime default dolphin.desktop inode/directory
 ```
+
+# Chromium browser not opening downloaded files correctly in Razor
+
+This is a bug in the xdg-utils, this bug was fixed on last stable version of it. So ask maintainers to update package in the your distributive. Now Razor-qt contains own fixed version of xdg-mime and xdg-open. (/usr/lib64/razor-xdg-tools).
+
+In some distos Chromium use your own xdg-mime (for example /usr/lib/chromium-browser/xdg-mime in Ubuntu) so our fixed versions of the xdg-utils don't work. Just now you can fix it run the next command (in this example we associate zip file with ark application):
+```
+$ xdg-mime default ark.desktop application/zip
+```
