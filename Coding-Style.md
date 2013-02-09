@@ -116,18 +116,6 @@ Try to keep lines shorter than _100 characters_, inserting line breaks as necess
 
 ## Including headers
 
-* If you add `#includes` for Qt classes, use both the module and class name. This allows library code to be used by applications without excessive compiler include paths.
-
-_Example:_
-
-```c++
-// Wrong
-#include <QString>
-
-// Correct
-#include <QtCore/QString>
-```
-
 * In source files, include specialized headers first, then generic headers.
 
 _Example:_
