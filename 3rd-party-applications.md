@@ -219,7 +219,7 @@ browse, edit, add, organize, analyze, etc.
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
 * Font viewer
-* wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman))
+* wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman-ui))
 * CD/USB ISO burner (like k3b)
 * hex editor (For developers), see [qhexedit2](http://qhexedit2.googlecode.com/)
 * Mail client and/or the whole PIM suite
