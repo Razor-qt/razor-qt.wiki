@@ -35,7 +35,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Graphic Tools
 * [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
-* [screengrab](http://code.google.com/p/screengrab-qt/) — Screenshot app. Very good but dead development (QtDesktop)
+* [screengrab](https://github.com/DOOMer/ScreenGrab) — Screenshot application (QtDesktop)
 * [Scribus](http://www.scribus.net/) - A desktop publishing program
 * [fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
 * [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
