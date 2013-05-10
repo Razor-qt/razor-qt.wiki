@@ -91,7 +91,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
 
 ### Terminal emulators
-* [qterminal](https://gitorious.org/qterminal) —  terminal emulator (maintainer: pvanek, QtDesktop)
+* [qterminal](https://github.com/qterminal/) —  terminal emulator (maintainer: pvanek, QtDesktop)
 
 ### Bittorrent Clients
 * [qBittorrent](http://www.qbittorrent.org/) —  An advanced P2P bittorrent client.
