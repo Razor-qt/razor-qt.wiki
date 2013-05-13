@@ -4,8 +4,29 @@
  * theme content
  * file formats
  * folders
-* Some notes about QSS
+* Some notes about QSS (inheritance)
 * Theme parts
+ * desktop
+  * analogclock
+  * helloworld
+  * iconview
+  * notepad
+ * panel
+  * clock
+  * colorpicker
+  * cpuload
+  * desktopswitch
+  * mainmenu
+  * mount
+  * networkmonitor
+  * panelvolume
+  * quicklaunch
+  * screensaver
+  * sensors
+  * showdesktop
+  * showdesktop
+  * taskbar
+  * tray
  * applications
- * panel plugins
+ * greeter
 * Some hints
