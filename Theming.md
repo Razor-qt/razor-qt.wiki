@@ -7,5 +7,5 @@
 * Some notes about QSS
 * Theme parts
  * applications
- * panels plugins
+ * panel plugins
 * Some hints
