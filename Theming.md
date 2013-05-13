@@ -6,26 +6,27 @@
  * folders
 * Some notes about QSS (inheritance)
 * Theme parts
+ * common (wallpaper.cfg, preview.png?)
  * desktop (razor-desktop.qss)
      * analogclock
      * helloworld
      * iconview
-     * notepad
+     * notepad (NotepadWin)
  * panel (razor-panel.qss)
-     * clock
+     * clock (#Clock)
      * colorpicker
      * cpuload
-     * desktopswitch
-     * mainmenu
-     * mount
+     * desktopswitch (#DesktopSwitch)
+     * mainmenu (#MainMenu)
+     * mount (MountButton, #RazorMountPopup)
      * networkmonitor
      * panelvolume
-     * quicklaunch
-     * screensaver
+     * quicklaunch (#QuickLaunch)
+     * screensaver (#PanelScreenSaver)
      * sensors
-     * showdesktop
-     * taskbar
-     * tray
+     * showdesktop (#ShowDesktop)
+     * taskbar (#TaskBar)
+     * tray (#Tray, TrayIcon)
  * other applications
      * appswitcher (razor-appswitcher.qss)
      * notificaion (razor-notificationd.qss)
