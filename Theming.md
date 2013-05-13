@@ -24,7 +24,6 @@
      * screensaver
      * sensors
      * showdesktop
-     * showdesktop
      * taskbar
      * tray
  * other applications
