@@ -5,6 +5,10 @@
  * file formats
  * folders
 * Some notes about QSS (inheritance)
+  http://qt-project.org/doc/qt-4.8/stylesheet.html
+  http://qt-project.org/doc/qt-4.8/stylesheet-syntax.html
+  https://qt-project.org/doc/qt-4.8/stylesheet-reference.html
+  https://qt-project.org/doc/qt-4.8/stylesheet-customizing.html
 * Theme parts
  * common (wallpaper.cfg, preview.png?)
  * desktop (razor-desktop.qss)
