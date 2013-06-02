@@ -39,6 +39,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Graphic Tools
 * [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
+* [Sir]( http://sir.projet-libre.org/) — Simple image resizer in qt4 
 * [Screengrab](https://github.com/DOOMer/ScreenGrab) — Screenshot application (QtDesktop)
 * [Scribus](http://www.scribus.net/) - A desktop publishing program
 * [Fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
@@ -52,6 +53,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [ffdiaporama](http://ffdiaporama.tuxfamily.org) —  Creation of videos sequences from images, titles, music
 * [hybrid-encoder](http://www.selur.de/) — A very complete gui for video encoding.
 * [Shotcut](http://www.shotcut.org/) - a free, open source, cross-platform video editor
+* [Feff]( http://qt-apps.org/content/show.php/Feff?content=140298) - Qt frontend for FFmpeg. 
 
 ### Text Editors
 * [Juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
@@ -90,6 +92,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
 * [Hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
 * [Dino](http://dfm.sourceforge.net/) — an easy to use and powerful file manager. Includes a built in text editor.
+* [Newbreeze](http://qt-apps.org/content/show.php/NewBreeze?content=154427) — A word unscrambling game 
 
 ### Archivers
 * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
@@ -107,15 +110,14 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### PDF viewers
 * [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
-* [Pdf Viewer](http://qt-apps.org/content/show.php/Pdf+Viewer?content=149637) -  A simple program for viewing PDF files.
+* [PdfViewer](http://qt-apps.org/content/show.php/Pdf+Viewer?content=149637) -  A simple program for viewing PDF files.
 
 ### Web Applications
 * [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
 * [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
-* [qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
-* [mediadownloader](http://mediadownloader.cz.cc/) - Application for searching images and videos in the Internet.
-* [rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
-* [nomnom](http://nomnom.sourceforge.net/) —Application for downloading videos from Youtube and other similar video websites.
+* [Qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
+* [Rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
+* [Quiterss](http://code.google.com/p/rss-guard/) - A fast and light rss ,feed reader written in C++/Qt4 
 
 ### FTP Software
 * [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
@@ -133,6 +135,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [copyq](https://github.com/hluk/CopyQ) -clipboard manager with searchable and editable history.
 * [TinyMount](https://github.com/limansky/tinymount) - is a little GUI tool for mount/unmount devices, using UDisks and Qt.
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
+* [qpass](http://qpass.sourceforge.net) - Fast and light-weight File Manager
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
 * [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
 * [Qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
@@ -144,7 +147,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Top](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=Top&full=1) — windowed version of the console top command.
 * [Taskbar](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=taskbar&full=1) — a transparent taskbar to collect users favorite applications and run them in a simple click.
 * [Transparency](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=transparency&full=1) —  a set of transparent applications.
-* [Razor XRandr](https://github.com/zballina/razorxrandr) — Clone of Randr of System Settings KDE, based solely on Qt libraries.
+
 
 ### eBook Managers & Readers
 * [Calibre](http://calibre-ebook.com/) — Ebook management application.
@@ -172,7 +175,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### CAD Software
 * [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
-* [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
 
 ### Misc.
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
@@ -196,11 +198,8 @@ functions
 * [git-cola](http://git-cola.github.com/) — A powerful GUI for Git.
 * [cdcat](http://cdcat.sourceforge.net/) — CD/DVD/Media catalog software (QT based).
 * [YaNMa](https://github.com/TheUglyDuckling/YaNMa) — Yet another NetworkManager applet written in PyQt.
+* [Qcomicbook](http://qcomicbook.linux-projects.net) — A viewer for comic book archives 
 
-
-
-### Security.
-* [PeerGuardian](http://sourceforge.net/projects/peerguardian/) —PeerGuardian is a privacy oriented firewall application (GUI). .
 
 
 ### Games.
@@ -215,7 +214,8 @@ browse, edit, add, organize, analyze, etc.
 * [yabause-qt ](http://yabause.org/) — A Sega Saturn emulator with QT interface.
 * [CuteMupen](https://sourceforge.net/projects/cutemupen/) - Mupen64plus (v2) frontend emulator for N64 roms
 * [bsnes](http://byuu.org/bsnes/) — Super Nintendo Entertainment System (SNES) emulator focused on accuracy.
-
+* [Gottet]( http://gottcode.org/gottet/) — A QT4 tetris game 
+* [Connectagram]( http://gottcode.org/connectagram/) — A word unscrambling game
 
 
 ## Needed applications/Qt alternatives
