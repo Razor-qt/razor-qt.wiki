@@ -87,11 +87,11 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### File Managers
 * [Andromeda](https://gitorious.org/andromeda) — (QtDesktop)
-* [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
 * [Qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
-* [Hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
-* [Dino](http://dfm.sourceforge.net/) — an easy to use and powerful file manager. Includes a built in text editor.
 * [Newbreeze](http://qt-apps.org/content/show.php/NewBreeze?content=154427) — Fast and light-weight File Manager (QT4) 
+* [Hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
+* [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
+
 
 ### Archivers
 * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
