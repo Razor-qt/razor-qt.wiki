@@ -55,13 +55,14 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Text Editors
 * [Juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
-* [Texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
 * [Tea](http://tea-editor.sourceforge.net/) — text editor with an ultimate small sizethat provides you hundreds of functions.
+* [Qedit](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qedit&full=1) — A modern, standalone and multi-purpose text editor. 
+* [Vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
+* [Texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
 * [FocusWriter](http://gottcode.org/focuswriter/) — A simple fullscreen word processor
 * [Qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
 * [Lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
-* [Vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
-* [Qedit](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qedit&full=1) — A modern, standalone and multi-purpose text editor. 
+
 
 ### Web Browsers
 * [Arora](http://code.google.com/p/arora/) — The original QtWebkit browser, development dead since May 2011
