@@ -5,29 +5,33 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ## Desktop
 
 ### Media Players
-* [smplayer](http://smplayer.sourceforge.net/) — the original fully-featured Qt4 frontend for mplayer/mplayer2
-* [smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
-* [umplayer](http://www.umplayer.com/) — Frontend for mplayer. Fork of SMPlayer.
-* [vlc](http://www.videolan.org/vlc/) — Standalone media player
-* [CMPlayer](http://code.google.com/p/cmplayer/) —  A multimedia player which (ultimately) does not requre any complex configure or something for Linux and Mac OS X.
+* [Smplayer](http://smplayer.sourceforge.net/) — the original fully-featured Qt4 frontend for mplayer/mplayer2
+* [Smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
+* [Umplayer](http://www.umplayer.com/) — Frontend for mplayer. Fork of SMPlayer.
+* [Vlc](http://www.videolan.org/vlc/) — Standalone media player
+* [QMPlay2](http://qt-apps.org/content/show.php/QMPlay2?content=153339) — It can plays all formats and stream supported by ffmpeg and libmodplug. It has integrated Youtube browser.
+* [Xt7-player](http://qt-apps.org/content/show.php/Xt7-player+3?content=151684) — Xt7 is an mplayer gui that aims to be a complete interface to its tons of options coded keeping usability in mind.
 
 ### Music Players
 * [Clementine](http://www.clementine-player.org/) — modern music player and library organiser inspired by Amarok 1.4.
+* [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
+* [Tomahawk](http://www.tomahawk-player.org/) — The social media player.
 * [Musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
 * [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
-* [QMPDClient](http://bitcheese.net/wiki/QMPDClient/) —  Qt4-based front-end for MPD.
-* [Tomahawk](http://www.tomahawk-player.org/) — The social media player.
-* [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
+* [Quimup](http://coonsden.com/) —  A client for the Music Player Daemon (MPD) written in C++ and QT
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qastools/applications/qasmixer.html) — sound mixer/volume handler (QtDesktop)
+* [EKO](http://qt-apps.org/content/show.php/EKO?content=136558) — EKO is a simple sound editor
+* [Flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
+* [Qtractor](http://qtractor.sourceforge.net/qtractor-index.html) - An audio/MIDI multi-track sequencer application
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
 ### Image Viewers
-* [nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
-* [photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerful and highly configurable image viewer.
-* [limoo](http://getsilicon.org/limoo/) - An Image viewer, created using QML, Qt and C++
-* [qiviewer](http://code.google.com/p/qiviewer/) - A Qt image viewer, designed to be fast and lightweight.
+* [Nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
+* [Photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerful and highly configurable image viewer.
+* [Limoo](http://getsilicon.org/limoo/) - An Image viewer, created using QML, Qt and C++
+* [Qiviewer](http://code.google.com/p/qiviewer/) - A Qt image viewer, designed to be fast and lightweight.
 
 ### Image Editors
 * [EasyPaint](https://github.com/Gr1N/EasyPaint) — Simple image editor under active development
@@ -35,12 +39,12 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Graphic Tools
 * [Converseen](http://converseen.sourceforge.net/) — image converter and resizer
-* [screengrab](https://github.com/DOOMer/ScreenGrab) — Screenshot application (QtDesktop)
+* [Screengrab](https://github.com/DOOMer/ScreenGrab) — Screenshot application (QtDesktop)
 * [Scribus](http://www.scribus.net/) - A desktop publishing program
-* [fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
+* [Fotowall](http://www.enricoros.com/opensource/fotowall/) —  A tool for rendering collages from photos or pictures
 * [Luminancehdr](http://qtpfsgui.sourceforge.net/) —  graphical user interface application that aims to provide a workflow for HDR imaging
-* [posterazor](http://posterazor.sourceforge.net/) — PosteRazor cuts a raster image into pieces which can be printed and assembled to a poster.
-* [trimage](http://trimage.org) — A GUI based lossless image compressor.
+* [Posterazor](http://posterazor.sourceforge.net/) — PosteRazor cuts a raster image into pieces which can be printed and assembled to a poster.
+* [Trimage](http://trimage.org) — A GUI based lossless image compressor.
 
 
 ### Video Editors
@@ -50,14 +54,13 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Shotcut](http://www.shotcut.org/) - a free, open source, cross-platform video editor
 
 ### Text Editors
-* [juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
-* [texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
-* [tea](http://tea-editor.sourceforge.net/) — text editor with an ultimate small sizethat provides you hundreds of functions.
+* [Juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
+* [Texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
+* [Tea](http://tea-editor.sourceforge.net/) — text editor with an ultimate small sizethat provides you hundreds of functions.
 * [FocusWriter](http://gottcode.org/focuswriter/) — A simple fullscreen word processor
-* [qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
-* [lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
-* [vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
-
+* [Qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
+* [Lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
+* [Vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
 
 
 ### Web Browsers
@@ -77,15 +80,15 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Licq](http://licq.org/) —  Advanced graphical ICQ clone
 
 ### Twitter Clients
-* [qwit](http://code.google.com/p/qwit/) — a client for Twitter
-* [qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
-* [hotot-qt](http://www.hotot.org/) — A lightweight & open source microblogging software (twitter identi.ca).
+* [Qwit](http://code.google.com/p/qwit/) — a client for Twitter
+* [Qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
+* [Hotot-qt](http://www.hotot.org/) — A lightweight & open source microblogging software (twitter identi.ca).
 
 ### File Managers
-* [andromeda](https://gitorious.org/andromeda) — (QtDesktop)
+* [Andromeda](https://gitorious.org/andromeda) — (QtDesktop)
 * [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
-* [qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
-* [hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
+* [Qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
+* [Hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
 * [Dino](http://dfm.sourceforge.net/) — an easy to use and powerful file manager. Includes a built in text editor.
 
 ### Archivers
@@ -122,7 +125,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [spideroak](https://spideroak.com/) - Secure and consolidated free online backup, storage, access, sharing & sync tool for Windows, Mac OS X, and Linux.
 
 ### Notes Managment
-* [zNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
+* [ZNotes](http://github.com/proton/zNotes) —Lightweight application for notes managment with simple interface
 * [Basqet](http://code.google.com/p/basqet/) —  A note-taking application similar to Basket
 * [LoNote](http://code.google.com/p/lonote/) — A simple and fast note-taking application using Webkit engine and is written by PyQt.
 
@@ -132,8 +135,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [keepassx](http://www.keepassx.org/) - Cross platform password manager
 * [ptbatterysystemtray](https://gitorious.org/ptbatterysystemtray) — power management (QtDesktop)
 * [QBat](http://qbat.sourceforge.net/) — A small tool based on Qt4 to display battery stats in system tray
-* [qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
-* [qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
+* [Qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
+* [Qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
 * [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
 * [QGMailNotifier](http://qt-apps.org/content/show.php/QGMailNotifier?content=85979) - A  GMail notifier.
@@ -172,7 +175,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [freecad](http://sourceforge.net/apps/mediawiki/free-cad/) - A general purpose 3D CAD modeler
 
 ### Misc.
-* [flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
 * [dnetstats](http://checkppp.weebly.com/index.html) - Graphic monitor for the network. Show the network stats and the netmap
@@ -213,7 +215,6 @@ browse, edit, add, organize, analyze, etc.
 * [yabause-qt ](http://yabause.org/) — A Sega Saturn emulator with QT interface.
 * [CuteMupen](https://sourceforge.net/projects/cutemupen/) - Mupen64plus (v2) frontend emulator for N64 roms
 * [bsnes](http://byuu.org/bsnes/) — Super Nintendo Entertainment System (SNES) emulator focused on accuracy.
-* [nikki](http://joyridelabs.de/game/) — Nikki and the robots: A game where you take the role of Nikki and try to cross those evil plans on behalf of a secret organization.
 
 
 
