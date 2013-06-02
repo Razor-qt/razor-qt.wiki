@@ -63,7 +63,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
 * [Lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
 * [Vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
-
+* [Qedit](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qedit&full=1) — A modern, standalone and multi-purpose text editor. 
 
 ### Web Browsers
 * [Arora](http://code.google.com/p/arora/) — The original QtWebkit browser, development dead since May 2011
@@ -118,6 +118,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
 * [Rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 * [Quiterss](http://code.google.com/p/rss-guard/) - A fast and light rss ,feed reader written in C++/Qt4 
+* [weboob]( http://weboob.org/) - Web Out Of Browsers provides several applications to interact with a lot of websites.  
 
 ### FTP Software
 * [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
@@ -141,13 +142,15 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Qlipper](http://code.google.com/p/qlipper/) — clipboard manager (maintainer: pvanek, QtDesktop)
 * [Qps](http://kldp.net/projects/qps) — Process manager. Development is dead.
 * [qxkb](http://code.google.com/p/qxkb/) — keyboard layout/language switcher (QtDesktop)
-* [searchmonkey ](http://searchmonkey.sourceforge.net/) - A powerful GUI search utility for matching regex patterns
+* [searchmonkey ]( http://www.lesbonscomptes.com/recoll/) - A powerful GUI search utility for matching regex patterns
+* [recoll](http://searchmonkey.sourceforge.net/) - Full text search tool based on Xapian backend.
 * [QGMailNotifier](http://qt-apps.org/content/show.php/QGMailNotifier?content=85979) - A  GMail notifier.
 * [Xgrabcolor](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=xgrabcolor&full=1) - A basic color picker
 * [Top](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=Top&full=1) — windowed version of the console top command.
 * [Taskbar](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=taskbar&full=1) — a transparent taskbar to collect users favorite applications and run them in a simple click.
 * [Transparency](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=transparency&full=1) —  a set of transparent applications.
-
+* [Qx11grab](http://qx11grab.hjcms.de/) - Qt4 applet for recording x11 windows with ffmpeg.
+* [kapow](http://gottcode.org/kapow/) - Punch clock to track time spent on projects,
 
 ### eBook Managers & Readers
 * [Calibre](http://calibre-ebook.com/) — Ebook management application.
