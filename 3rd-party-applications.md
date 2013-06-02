@@ -219,7 +219,7 @@ browse, edit, add, organize, analyze, etc.
 * [bsnes](http://byuu.org/bsnes/) — Super Nintendo Entertainment System (SNES) emulator focused on accuracy.
 * [Gottet]( http://gottcode.org/gottet/) — A QT4 tetris game 
 * [Connectagram]( http://gottcode.org/connectagram/) — A word unscrambling game
-
+* [Simsu]( http://gottcode.org/simsu/) — A basic Sudoku game 
 
 ## Needed applications/Qt alternatives
 * Webcam application (Like Cheese)
