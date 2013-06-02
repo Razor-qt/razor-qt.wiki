@@ -29,7 +29,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Image Viewers
 * [Nomacs](http://www.nomacs.org/) — image viewer (QtDesktop)
 * [Photo](http://qt-apps.org/content/show.php/Photo?content=147453) — A fast, simple, good looking, yet powerful and highly configurable image viewer.
-* [Limoo](http://getsilicon.org/limoo/) - An Image viewer, created using QML, Qt and C++
 * [Qiviewer](http://code.google.com/p/qiviewer/) - A Qt image viewer, designed to be fast and lightweight.
 
 ### Image Editors
