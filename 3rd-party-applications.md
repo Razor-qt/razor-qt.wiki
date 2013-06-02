@@ -92,7 +92,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
 * [Hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
 * [Dino](http://dfm.sourceforge.net/) — an easy to use and powerful file manager. Includes a built in text editor.
-* [Newbreeze](http://qt-apps.org/content/show.php/NewBreeze?content=154427) — A word unscrambling game 
+* [Newbreeze](http://qt-apps.org/content/show.php/NewBreeze?content=154427) — Fast and light-weight File Manager (QT4) 
 
 ### Archivers
 * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
