@@ -27,12 +27,13 @@ Themes shipped with the source code contain:
 * one or more image for desktop background,
 * icons for some applications in subfolders, usually: razor-lightdm-greeter, razor-notificationd, razor-power and razor-runner.
 
+### File formats
 
-### file formats
+#### QSS
 
-### folders
+QSS - are Qt Style Sheets files. In short words - it's Qt-flavoured CSS.  
 
-## Some notes about QSS (inheritance)
+Official docs are pretty good:
 
   http://qt-project.org/doc/qt-4.8/stylesheet.html
 
@@ -41,6 +42,13 @@ Themes shipped with the source code contain:
   https://qt-project.org/doc/qt-4.8/stylesheet-reference.html
 
   https://qt-project.org/doc/qt-4.8/stylesheet-customizing.html
+
+#### CFG
+
+wallpaper.cfg - is actually an INI file.  
+
+It has 'wallpapers' array on the global level. Each item has key 'file' pointing to a raster image file. Each entry corresponds to each screen. Probably SVG support will be added in the future.
+
 
 ## Theme parts
 
