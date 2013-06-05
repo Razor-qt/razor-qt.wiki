@@ -1,11 +1,38 @@
-## Plan for this doc
+## Overview
+
+### Theme content
+
+Theme is basically a folder. Folder's name is the theme name.  
+
+Razor-Qt looks for theme folders in:
+* ~/.local/share/razor/themes/
+* /usr/local/share/razor/themes/
+* /usr/share/razor/themes/
+
+To tell the truth only if a folder contains file razor-panel.qss it is considered a theme. With just this one empty file it will look ugly, believe me.  
+
+Complete theme would include these files:
+* preview.png
+* razor-appswitcher.qss
+* razor-desktop.qss
+* razor-lightdm-greeter.qss
+* razor-notificationd.qss
+* razor-panel.qss
+* razor-power.qss
+* razor-runner.qss
+* wallpaper.cfg
+and most probably some images.  
+
+Themes shipped with the source code contain:
+* one or more image for desktop background,
+* icons for some applications in subfolders, usually: razor-lightdm-greeter, razor-notificationd, razor-power and razor-runner.
 
 
-* Overview
- * theme content
- * file formats
- * folders
-* Some notes about QSS (inheritance)
+### file formats
+
+### folders
+
+## Some notes about QSS (inheritance)
 
   http://qt-project.org/doc/qt-4.8/stylesheet.html
 
@@ -15,14 +42,19 @@
 
   https://qt-project.org/doc/qt-4.8/stylesheet-customizing.html
 
-* Theme parts
- * common (wallpaper.cfg, preview.png?)
- * desktop (razor-desktop.qss)
-     * analogclock
-     * helloworld
-     * iconview
-     * notepad (NotepadWin)
- * panel (razor-panel.qss)
+## Theme parts
+
+### common (wallpaper.cfg, preview.png?)
+
+### desktop (razor-desktop.qss)
+
+* analogclock
+* helloworld
+* iconview
+* notepad (NotepadWin)
+
+### panel (razor-panel.qss)
+
      * clock (#Clock)
      * colorpicker
      * cpuload
@@ -37,10 +69,14 @@
      * showdesktop (#ShowDesktop)
      * taskbar (#TaskBar)
      * tray (#Tray, TrayIcon)
- * other applications
+
+### other applications
+
      * appswitcher (razor-appswitcher.qss)
      * notificaion (razor-notificationd.qss)
      * power (razor-power.qss)
      * runner (razor-runner.qss)
- * greeter (razor-lightdm-greeter/razor-lightdm-greeter.qss)
-* Some hints
+
+### greeter (razor-lightdm-greeter/razor-lightdm-greeter.qss)
+
+## Some hints
