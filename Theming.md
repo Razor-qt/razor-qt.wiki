@@ -52,8 +52,6 @@ It has 'wallpapers' array on the global level. Each item has key 'file' pointing
 
 ## Theme parts
 
-### common (wallpaper.cfg, preview.png?)
-
 ### desktop (razor-desktop.qss)
 
 * analogclock
