@@ -126,7 +126,7 @@ in the input-field, the script will get these 5 lines in standard input:
    The keys **title** and **command** are mandatory. **icon**, **comment** and **tooltip** _may_ be omitted.
 * The maps can contain other keys. They will be ignored. In the future the set of keys recognized by razor-runner may be extended.
 * When the script has produced a document, the items of that document stays in razor-runners dropdown list until the script produces a new document. 
-  To eraze all items previously produces, the script can send an empty document (see below).
+  To eraze all items previously produced, the script can send an empty document (see below).
 * The YAML document must start with the line  
       ---  
   and end with the line  
