@@ -1,7 +1,7 @@
 Razor runner scripting
 ======================
 
-** Note: This is feature is expected to be in Razor-qt 0.6.0, once it is released. Until then you can try i out by getting Razor from [git](https://github.com/Razor-qt/razor-qt.git) **
+**Note: This is feature is expected to be in Razor-qt 0.6.0, once it is released. Until then you can try i out by getting Razor from [git](https://github.com/Razor-qt/razor-qt.git)**
 
 What is this?
 -------------
