@@ -2,7 +2,9 @@ To coordinate the merging process and avoid duplicated work or conflicts, TODOs 
 Please feel free to add any content to this page.
 
 Here is a list of what people are doing:
-* Adys/Jerome Leclanche:
+* Adys/Jerome Leclanche (Adys/jleclanche on IRC):
+ 1. UX & testing for Qt port
+ 2. Coordinating Razor 0.6 release
 
 * Kermit/Maciej Płaza: 
 
@@ -19,7 +21,7 @@ Here is a list of what people are doing:
  1. global shortcut keys (daemon, client lib, and related widgets)
  2. lxqt-settings module: https://github.com/kuzmas/lxqt-settings
 
-* pvanek/Petr Vanek:
+* pvanek/Petr Vanek (pvanek/subik|mac_ on irc):
 
 * surlykke/Christian Surlykke
  1. merge autosuspend and screen-locker into one power management module (https://github.com/surlykke/lxde-powermanagement.git)
