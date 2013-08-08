@@ -1,4 +1,4 @@
-To coordinate the merging process and avoid duplicated work or conflicts, TODOs and poeple working on them are documented here.
+To coordinate the merging process and avoid duplicated work or conflicts, TODOs and people working on them are documented here.
 Please feel free to add any content to this page.
 
 Here is a list of what people are doing:
