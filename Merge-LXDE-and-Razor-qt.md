@@ -42,4 +42,35 @@ Here is a list of what people are doing:
  2. pcmanfm (gtk+ version)
  3. will work on the qt version after releasing the gtk+ version
 
-TODO:
+## TODO:
+Base libraries
+* liblxqt: luis-pereira
+* liblxqt-mount: 
+* liblxqt-settings: kuzma
+* libsysstat: kuzma
+* razor-global-key-shortcuts-client: kuzma
+* libqtxdg: SokoloffA, luis-pereira
+* libfm/libfm-qt: lstranger, pcman
+* libmenu-cache: lstranger, pcman
+
+Core components:
+* lxqt-panel: SokoloffA
+* pcmanfm-qt: pcman
+* lxsession: gilir
+* lxqt-power-management: surlykke
+* lxqt-policykit:
+* lxqt-about: 
+* lxqt-notificationd:
+* lxqt-runner:
+* lxqt-shortcuts (name is not yet determined): kuzma
+* lxqt-openssh-askpass:
+* lxqt-image-viewer: pcman
+
+Configurations:
+* lxqt-config: this may needs to be split as well
+* lxqt-config-input: pcman
+* lxqt-config-monitor: should we use this? https://github.com/zballina/razorxrandr
+* obconf-qt: pcman
+* lxqt-theme: a more power theme config tool is wanted (like lxappearance)
+
+Accessories:
