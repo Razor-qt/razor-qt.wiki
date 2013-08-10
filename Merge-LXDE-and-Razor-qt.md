@@ -25,7 +25,8 @@ Here is a list of what people are doing:
 
 * surlykke/Christian Surlykke
  1. merge autosuspend and screen-locker into one power management module (https://github.com/surlykke/lxde-powermanagement.git)
- 2. build tools: https://github.com/surlykke/lxde-buildtools.git
+ 1. lxqt-lightdm-greeter module.
+ 1. build tools: https://github.com/surlykke/lxde-buildtools.git
 
 * Luís Pereira:
  1. split libqtxdg: https://github.com/luis-pereira/qtxdg
