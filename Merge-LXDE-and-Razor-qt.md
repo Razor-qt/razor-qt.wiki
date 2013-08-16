@@ -75,3 +75,4 @@ Configurations:
 * lxqt-theme: a more power theme config tool is wanted (like lxappearance)
 
 Accessories:
+* lxqt-task-manager: pcman (in planning, not started yet)
