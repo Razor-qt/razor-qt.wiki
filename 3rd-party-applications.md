@@ -6,6 +6,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Media Players
 * [Smplayer](http://smplayer.sourceforge.net/) — the original fully-featured Qt4 frontend for mplayer/mplayer2
+* [mpv](http://mpv.io/) - A media player based on MPlayer and mplayer2. It supports a wide variety of video file formats, audio and video codecs, and subtitle types.
 * [Smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
 * [Vlc](http://www.videolan.org/vlc/) — Standalone media player
 * [QMPlay2](http://qt-apps.org/content/show.php/QMPlay2?content=153339) — It can plays all formats and stream supported by ffmpeg and libmodplug. It has integrated Youtube browser.
