@@ -116,7 +116,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
 * [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
 * [Qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
-* [Rssguard](http://code.google.com/p/rss-guard/) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
+* [Rssguard](http://qt-apps.org/content/show.php/?content=147872) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 * [Quiterss](http://code.google.com/p/rss-guard/) - A fast and light rss ,feed reader written in C++/Qt4 
 * [weboob]( http://weboob.org/) - Web Out Of Browsers provides several applications to interact with a lot of websites.  
 
