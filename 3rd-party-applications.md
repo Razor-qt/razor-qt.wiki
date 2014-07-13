@@ -5,9 +5,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ## Desktop
 
 ### Media Players
-* [Smplayer](http://smplayer.sourceforge.net/) — the original fully-featured Qt4 frontend for mplayer/mplayer2
+* [Smplayer](http://smplayer.sourceforge.net/) — the original fully-featured Qt4/5 frontend for mplayer/mplayer2
 * [mpv](http://mpv.io/) - A media player based on MPlayer and mplayer2. It supports a wide variety of video file formats, audio and video codecs, and subtitle types.
-* [Smplayer2](https://github.com/lachs0r/SMPlayer2) — Frontend for mplayer/mplayer2. Fork of SMPlayer.
 * [Vlc](http://www.videolan.org/vlc/) — Standalone media player
 * [QMPlay2](http://qt-apps.org/content/show.php/QMPlay2?content=153339) — It can plays all formats and stream supported by ffmpeg and libmodplug. It has integrated Youtube browser.
 * [Xt7-player](http://qt-apps.org/content/show.php/Xt7-player+3?content=151684) — Xt7 is an mplayer gui that aims to be a complete interface to its tons of options coded keeping usability in mind.
@@ -18,13 +17,14 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Tomahawk](http://www.tomahawk-player.org/) — The social media player.
 * [Musique](http://flavio.tordini.org/musique) — Music player with a clean and innovative interface.
 * [Qmmp](http://qmmp.ylsoftware.com/) — Audio-player, the user interface is similar to winamp or xmms.
-* [Quimup](http://coonsden.com/) —  A client for the Music Player Daemon (MPD) written in C++ and QT
+* [Quimup](http://coonsden.com/) —  A client for the Music Player Daemon (MPD) written in C++ and Qt
 
 ### Sound apps
 * [qasmixer](http://xwmw.org/qastools/applications/qasmixer.html) — sound mixer/volume handler (QtDesktop)
 * [EKO](http://qt-apps.org/content/show.php/EKO?content=136558) — EKO is a simple sound editor
 * [Flacon](http://code.google.com/p/flacon/) - Tool to extract individual tracks from one big audio file.
 * [Qtractor](http://qtractor.sourceforge.net/qtractor-index.html) - An audio/MIDI multi-track sequencer application
+* [Kid3](http://kid3.sourceforge.net/) - Audio files tagger
 * See [issue #6](https://github.com/Razor-qt/razor-qt/issues/6)
 
 ### Image Viewers
@@ -46,7 +46,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Posterazor](http://posterazor.sourceforge.net/) — PosteRazor cuts a raster image into pieces which can be printed and assembled to a poster.
 * [Trimage](http://trimage.org) — A GUI based lossless image compressor.
 
-
 ### Video Editors
 * [Avidemux-qt](http://fixounet.free.fr/avidemux/) —  A graphical tool to edit video (QtDesktop)
 * [ffdiaporama](http://ffdiaporama.tuxfamily.org) —  Creation of videos sequences from images, titles, music
@@ -61,9 +60,8 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
 * [Texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
 * [FocusWriter](http://gottcode.org/focuswriter/) — A simple fullscreen word processor
-* [Qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in QT4
+* [Qxmledit](http://code.google.com/p/qxmledit/) — A simple XML editor written in Qt4
 * [Lyx](http://www.lyx.org/) — An advanced WYSIWYM document processor & LaTeX front-end
-
 
 ### Web Browsers
 * [Arora](http://code.google.com/p/arora/) — The original QtWebkit browser, development dead since May 2011
@@ -89,10 +87,9 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### File Managers
 * [Andromeda](https://gitorious.org/andromeda) — (QtDesktop)
 * [Qtfm](http://www.qtfm.org/) — Tabbed FM with Bookmarks support
-* [Newbreeze](http://qt-apps.org/content/show.php/NewBreeze?content=154427) — Fast and light-weight File Manager (QT4) 
-* [Hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager,renamer,id3 tagger,information changer ,.... tool.
+* [Newbreeze](http://qt-apps.org/content/show.php/NewBreeze?content=154427) — Fast and light-weight File Manager (Qt4) 
+* [Hamsimanager](http://hamsiapps.com/en/HamsiManager) — Hamsi Manager is a file manager, renamer, id3 tagger, information changer, ... tool.
 * [Double Commander](http://doublecmd.sf.net) — powerful double panel cross platform file manager, written in Object Pascal / Lazarus, which uses couple of toolkits for UI includes Qt
-
 
 ### Archivers
 * [peazip](http://peazip.org/) - Free, Open Source file and archive manager. Supports 7Z, ACE, ARC, CAB, ISO, PAQ, PEA, RAR, TAR, ZIP and many more archive formats.
@@ -114,14 +111,14 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 
 ### Web Applications
 * [Clipgrab](http://clipgrab.de/) — A video downloader and converter for YouTube, Veoh, DailyMotion, MyVideo,etc.
-* [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in QT. Watch YouTube videos without Flash Player.
+* [Minitube](http://flavio.tordini.org/minitube) —A native YouTube client in Qt. Watch YouTube videos without Flash Player.
 * [Qsopcast](http://code.google.com/p/qsopcast) - A front-end to p2p TV sopcast
 * [Rssguard](http://qt-apps.org/content/show.php/?content=147872) - RSS 0.92/1.0/2.0 & ATOM 1.0 feed reader (QtDesktop)
 * [Quiterss](http://code.google.com/p/rss-guard/) - A fast and light rss ,feed reader written in C++/Qt4 
 * [weboob]( http://weboob.org/) - Web Out Of Browsers provides several applications to interact with a lot of websites.  
 
 ### FTP Software
-* [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A QT client for FTP file transfer.
+* [qftp](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qftp-qt4&full=1) - A Qt client for FTP file transfer.
 
 ### Online Storage & Data Backup
 * [LuckyBackup](http://luckybackup.sourceforge.net/) — Backup & Sync tool
@@ -157,8 +154,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [fbreader](http://fbreader.org/) — An e-book reader for Linux
 * [coolreader3](http://www.coolreader.org/e-index.htm) — E-Book viewer for comfort reading (epub (non-DRM), fb2, txt, rtf, html, chm, tcr formats supported)
 
-
-
 ### Iso Tools
 * [Acetoneiso2](http://www.acetoneteam.org/) — An all in one ISO tool 
 * [silicon](http://www.hyperray.net/hyperget/silicon-auto-image-mounter) - Auto image mounter (Iso, Squashfs and ... files ).
@@ -171,7 +166,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [klatexformula](http://klatexformula.sourceforge.net/) —KLatexFormula is a program to easily get an image from a LaTeX formula .
 * [qtoctave](https://forja.rediris.es/projects/csl-qtoctave/) — qt frontend for octave.
 
-
 ### Dictionaries
 * [goldendict](http://goldendict.org/) — dictionary
 * [qstardict](http://qstardict.ylsoftware.com/index.php) — dictionary (QtDesktop)
@@ -179,7 +173,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### CAD Software
 * [LibreCAD](http://librecad.org/cms/home.html) —  2D-CAD application 
 
-### Misc.
+### Misc
 * [q4wine](http://qt-apps.org/content/show.php/q4wine?content=85751) — GUI for Wine
 * [2mandvd](http://2mandvd.tuxfamily.org/) -  DVD Authoring Maker In Linux Environment.
 * [dnetstats](http://checkppp.weebly.com/index.html) - Graphic monitor for the network. Show the network stats and the netmap
@@ -196,16 +190,14 @@ functions
 * [qpxtool](http://qpxtool.sourceforge.net/) - Open Source Solution which intends to give you access to all available Quality Checks
 * [kdiff3](http://kdiff3.sourceforge.net/) — A file comparator/merge tool
 * [kchmviewer](http://kchmviewer.sourceforge.net/) —A .chm files (MS HTML help file format) viewer .
-* [cuneiform-qt](http://en.altlinux.org/Cuneiform-Qt) — QT4-based GUI for Cuneiform OCR.
+* [cuneiform-qt](http://en.altlinux.org/Cuneiform-Qt) — Qt4-based GUI for Cuneiform OCR.
 * [qdvdauthor](http://qdvdauthor.sourceforge.net) — 'Q' DVD-Author is a Qt-based DVD authoring suite.
 * [git-cola](http://git-cola.github.com/) — A powerful GUI for Git.
-* [cdcat](http://cdcat.sourceforge.net/) — CD/DVD/Media catalog software (QT based).
+* [cdcat](http://cdcat.sourceforge.net/) — CD/DVD/Media catalog software (Qt based).
 * [YaNMa](https://github.com/TheUglyDuckling/YaNMa) — Yet another NetworkManager applet written in PyQt.
 * [Qcomicbook](http://qcomicbook.linux-projects.net) — A viewer for comic book archives 
 
-
-
-### Games.
+### Games
 * [Hugor loader](http://www.generalcoffee.com/hugo/gethugo.html) - Hugor is a cross-platform port of the Hugo Engine eaning which you can load and play adventure games created with Kent Tessman’s Hugo authoring system.
 * [Nikki and the robots](http://joyridelabs.de/game/) - futurisctic 2D platform adventure game.
 * [ColorCode](http://colorcode.laebisch.com/) - a free advanced MasterMind clone
@@ -214,10 +206,10 @@ functions
 * [GLPeces](http://pecesjocdetangr.sourceforge.net/) - create different figures by putting together pieces like squares, triangles, rectangles, and others
 * [Chessx](http://chessx.sourceforge.net/?q=node/5) - operate on your collection of chess games in many ways:
 browse, edit, add, organize, analyze, etc.
-* [yabause-qt ](http://yabause.org/) — A Sega Saturn emulator with QT interface.
+* [yabause-qt ](http://yabause.org/) — A Sega Saturn emulator with Qt interface.
 * [CuteMupen](https://sourceforge.net/projects/cutemupen/) - Mupen64plus (v2) frontend emulator for N64 roms
 * [bsnes](http://byuu.org/bsnes/) — Super Nintendo Entertainment System (SNES) emulator focused on accuracy.
-* [Gottet]( http://gottcode.org/gottet/) — A QT4 tetris game 
+* [Gottet]( http://gottcode.org/gottet/) — A Qt4 tetris game 
 * [Connectagram]( http://gottcode.org/connectagram/) — A word unscrambling game
 * [Simsu]( http://gottcode.org/simsu/) — A basic Sudoku game 
 
@@ -225,6 +217,6 @@ browse, edit, add, organize, analyze, etc.
 * Webcam application (Like Cheese)
 * Font viewer
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman-ui))
-* CD/USB ISO burner (like k3b)
+* CD/USB ISO burner (like K3b)
 * hex editor (For developers), see [qhexedit2](http://qhexedit2.googlecode.com/)
 * Mail client and/or the whole PIM suite
