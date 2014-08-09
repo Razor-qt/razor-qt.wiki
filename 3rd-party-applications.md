@@ -12,6 +12,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [Xt7-player](http://qt-apps.org/content/show.php/Xt7-player+3?content=151684) — Xt7 is an mplayer gui that aims to be a complete interface to its tons of options coded keeping usability in mind.
 
 ### Music Players
+* [Cantata](https://code.google.com/p/cantata/) — Extremely featureful MPD client, with Qt4 and Qt5 interfaces.
 * [Clementine](http://www.clementine-player.org/) — modern music player and library organiser inspired by Amarok 1.4.
 * [YaRock](http://qt-apps.org/content/show.php?content=129372) — Modern Music Player with collection browser based on cover art.
 * [Tomahawk](http://www.tomahawk-player.org/) — The social media player.
