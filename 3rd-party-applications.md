@@ -83,7 +83,6 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Twitter Clients
 * [Qwit](http://code.google.com/p/qwit/) — a client for Twitter
 * [Qtwitter](http://qtwitter.ahoy.net/) - Twitter Client 
-* [Hotot-qt](http://www.hotot.org/) — A lightweight & open source microblogging software (twitter identi.ca).
 
 ### File Managers
 * [Andromeda](https://gitorious.org/andromeda) — (QtDesktop)
