@@ -1,4 +1,4 @@
-suggested 3rd party apps to complete Qt based "fully featured" desktop.
+Suggested 3rd party apps to complete Qt based "fully featured" desktop.
 
 Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop repository](http://download.opensuse.org/repositories/X11:/QtDesktop/) — prebuilt binary packages for openSUSE, Fedora, Mandriva.
 
@@ -103,7 +103,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 * [qtorrent](http://thegraveyard.org/qtorrent.html) — A Bittorrent Qt GUI
 
 ### CD burning application
-* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.
+~~* [Silicon Empire ](http://getsilicon.org/) —set of tools to Burn, Copy, Backup, Manage your optical discs like CDs, DVDs and Blu-Rays.~~  *Dead link as of 2015/09/24*
 
 ### PDF viewers
 * [qpdfview](https://launchpad.net/qpdfview) - A tabbed PDF viewer using the poppler library.
