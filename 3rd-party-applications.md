@@ -214,7 +214,7 @@ browse, edit, add, organize, analyze, etc.
 * [Simsu]( http://gottcode.org/simsu/) — A basic Sudoku game 
 
 ## Needed applications/Qt alternatives
-* Webcam application (Like Cheese)
+* Webcam application (I suggest[qtcam] http://qt-apps.org/content/show.php/QtCAM?content=170897)
 * Font viewer
 * wifi/network connection mannager (I suggest [qconnman](https://github.com/OSSystems/qconnman-ui))
 * CD/USB ISO burner (like K3b)
