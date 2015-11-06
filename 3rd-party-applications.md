@@ -57,7 +57,7 @@ Note: if is the "QtDesktop" enlisted, the package is part of [QtDesktop reposito
 ### Text Editors
 * [Juffed](http://sourceforge.net/projects/juffed/) — text editor (QtDesktop)
 * [Tea](http://semiletov.org/tea/) — text editor with an ultimate small sizethat provides you hundreds of functions.
-* [Qedit](http://www.phenix.bnl.gov/WWW/publish/hpereira/software/index.php?page=package&package_list=software_list_qt4&package=qedit&full=1) — A modern, standalone and multi-purpose text editor. 
+* [Qedit](http://hugo.pereira.free.fr/software/index.php?page=package&package_list=software_list_qt4&package=qedit&full=0) — A modern, standalone and multi-purpose text editor. 
 * [Vim-qt](https://bitbucket.org/equalsraf/vim-qt/wiki/Home) — An experimental Qt gui for Vim
 * [Texmaker](http://www.xm1math.net/texmaker/index.html) — latex editor
 * [FocusWriter](http://gottcode.org/focuswriter/) — A simple fullscreen word processor
